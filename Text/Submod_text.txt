@@ -1,0 +1,744 @@
+﻿TEXT_COMPANY_CLONING_MANDALORE,Joenmen's Cloning Station
+TEXT_COMPANY_CLONING_MANDALORE_DESCRIPTION,Mand'alor Joenmen's personal Cloning Station based on Mandalore, where he experiments and creates clones of himself to perfect his Operation Rebirth.
+TEXT_COMPANY_UMBRELLA_HQ_DESCRIPTION,The Umbrella HQ is home to many strange experiments that require funding. In return, they will supply the occasional "super commander" for your faction.
+TEXT_CONQUEST_PROTEUS_BACARA,Bacara: The recent wars have made me realise I am wasting my potential. These recruits need a leader that can usher them into a new era of the Galaxy. I will be that leader. I count on your support Commander.
+TEXT_CONQUEST_PROTEUS_CALA,King Moore: My allies and I were all wronged by the Empire once. Now we stand together to take the Throne of the Emperor for the Triarchy.
+TEXT_CONQUEST_PROTEUS_DANNI,Darth Narlia: The time has come for the Sith to return. I am Darth Narlia, and the Sith now serve me. Join me Commander, or perish.
+TEXT_CONQUEST_PROTEUS_DENON,Vixus Vulpe: Long have I served the Empire and removed any weakness. Pestage is weak. It is time for a new Empire to rise up, mine.
+TEXT_CONQUEST_PROTEUS_IOD,Father Terminus: Welcome to the Imperial occult Division commander, we do hope you enjoy your stay with us. Glory to Gyro, and Victory to us.
+TEXT_CONQUEST_PROTEUS_JOENMEN,Joenmen: Now that pest Zsinj is gone, I can focus on my work. The galaxy will belong once again to the Mand'alor. Gar Mand'alor!
+TEXT_CONQUEST_PROTEUS_JOENMEN_2,Joenmen: I thought Zsinj would be our biggest issue but it seems the Emperor managed to get Project Necromancer fully functioning after all. No matter, the plan stays the same. The Galaxy will be ours.
+TEXT_CONQUEST_PROTEUS_JOENMEN_3,Joenmen: Right, I expected that Dark Empire to last longer. Commander, I believe we stand a much better chance at taking on the Empire now. For Mandalore!
+TEXT_CONQUEST_PROTEUS_JOENMEN_4,Joenmen: For years I have ruled the Mandalorians, yet the Empire cannot keep a ruler for more than a year. Let us show them how it is done Commander. For Mandalore!
+TEXT_CONQUEST_PROTEUS_MOLA,Mola The Hutt: The Galaxy thought it could exile me and forget about me. Well now I will show them the true power of this Superweapon.
+TEXT_CONQUEST_PROTEUS_OBLIVION,Darth Oblivion: With my master now dead, I am free to rule the Nemesis Imperium. The Galaxy will learn to fear the name K'ton Darjz, as I will bring them to Oblivion.
+TEXT_CONQUEST_PROTEUS_OTISS,Otiss: Join with me Commander, and we will prove to the Galaxy who the true Emperor is. 
+TEXT_CONQUEST_PROTEUS_OTISS_2,Otiss: with the chaos caused by the Dark Empire, we have managed to take the galactic capital! Long live the Empire!
+TEXT_CONQUEST_PROTEUS_OTISS_3,Otiss: The False Empire has ruined everything I have worked to build. Luckily I still have allies on Umbara who will assist us. Long live the Empire!
+TEXT_CONQUEST_PROTEUS_ROYAL_CORE,Yex: For years we have been weak, now we have the power to reclaim what was once lost. Wilhuff believes we have a claim to the throne, but as much as I thank him for saving my family, I do not trust he has our best intentions at heart.
+TEXT_CONQUEST_PROTEUS_TR3NCH,Tr3nch: My preparations are complete. Go commander and gather our allies, it is time for the Separatist Council to reform. [ Noo Vaas must survive to fully reform the Separatist Council ]
+TEXT_CONQUEST_PROTEUS_XOSEPH,Moff Xoseph: With the Emperor dead my mission has no purpose. Welcome back to the galaxy Admiral Trench, you will serve me well.
+TEXT_DISPLAY_OSL_DS,Secondary Defense: OSL-DS
+TEXT_ENCYCLOPEDIA_CLASS_ANAAKIN,Dark Jedi / General
+TEXT_ENCYCLOPEDIA_CLASS_ATELL,Corporate Alliance Senator
+TEXT_ENCYCLOPEDIA_CLASS_BACARA,High President
+TEXT_ENCYCLOPEDIA_CLASS_BANK,Director of the InterGalactic Banking Clan
+TEXT_ENCYCLOPEDIA_CLASS_BELLOQ,Archeologist
+TEXT_ENCYCLOPEDIA_CLASS_BOBB,Loronar Engineer
+TEXT_ENCYCLOPEDIA_CLASS_CLOVIS,Lord / Admiral
+TEXT_ENCYCLOPEDIA_CLASS_COUNT,Count of Serenno
+TEXT_ENCYCLOPEDIA_CLASS_DARTH_MASTER,Sith Master
+TEXT_ENCYCLOPEDIA_CLASS_DOMA,Royal Treasurer of The Ascendency
+TEXT_ENCYCLOPEDIA_CLASS_ENFORCER,Underboss
+TEXT_ENCYCLOPEDIA_CLASS_FATHER,Father / High Priest
+TEXT_ENCYCLOPEDIA_CLASS_FOREMAN,Lead Foreman/CEO
+TEXT_ENCYCLOPEDIA_CLASS_GRAND_VIZIER,Grand Vizier
+TEXT_ENCYCLOPEDIA_CLASS_GRANDE,Dark Jedi/Bounty Hunter
+TEXT_ENCYCLOPEDIA_CLASS_GYRO,God of Reality
+TEXT_ENCYCLOPEDIA_CLASS_HEAD_AGENT,Head Agent
+TEXT_ENCYCLOPEDIA_CLASS_HIGH_GENERAL,High General
+TEXT_ENCYCLOPEDIA_CLASS_INQUISITOR,Inquisitor
+TEXT_ENCYCLOPEDIA_CLASS_IOD_PRIEST,IOD Priest
+TEXT_ENCYCLOPEDIA_CLASS_ISENGARD,Dark Lord
+TEXT_ENCYCLOPEDIA_CLASS_ISENGARD_BODY,Remotely Controlled Capital Ship
+TEXT_ENCYCLOPEDIA_CLASS_JANGLE,Deranged Jedi
+TEXT_ENCYCLOPEDIA_CLASS_JO3N,Cyborg / Scientist
+TEXT_ENCYCLOPEDIA_CLASS_JOENMEEN,Fist of the Mand'alor
+TEXT_ENCYCLOPEDIA_CLASS_JOENMEN,Mand'alor
+TEXT_ENCYCLOPEDIA_CLASS_JOENMEN_ADMIN,Sector Al'verde
+TEXT_ENCYCLOPEDIA_CLASS_JOENMEN_REBORN,The Immortal Mand'alor
+TEXT_ENCYCLOPEDIA_CLASS_JOENMEN2,Cyborg Mand'alor
+TEXT_ENCYCLOPEDIA_CLASS_JOENMENN,Clone
+TEXT_ENCYCLOPEDIA_CLASS_JOENNMEN,Reborn Mand'alor
+TEXT_ENCYCLOPEDIA_CLASS_KING,King
+TEXT_ENCYCLOPEDIA_CLASS_KOR_AN,High Priest / Prophet
+TEXT_ENCYCLOPEDIA_CLASS_LARISSA,High Lady of the Royal Core
+TEXT_ENCYCLOPEDIA_CLASS_LORD_HIGH_GENERAL,Lord High General
+TEXT_ENCYCLOPEDIA_CLASS_LORONAR,Loronar Representative
+TEXT_ENCYCLOPEDIA_CLASS_MAGISTRATE,Magistrate
+TEXT_ENCYCLOPEDIA_CLASS_MANAGER,Manager
+TEXT_ENCYCLOPEDIA_CLASS_MASTER_SCIENTIST,Master Scientist
+TEXT_ENCYCLOPEDIA_CLASS_MOLA,Exiled Warlord
+TEXT_ENCYCLOPEDIA_CLASS_MONEYMAN,Authority Bookkeeper
+TEXT_ENCYCLOPEDIA_CLASS_MOTHER,Clan Mother
+TEXT_ENCYCLOPEDIA_CLASS_MUSICIAN,Famous Musician
+TEXT_ENCYCLOPEDIA_CLASS_NUKE,Sentient Bomb
+TEXT_ENCYCLOPEDIA_CLASS_ORDINII,General / Engineer
+TEXT_ENCYCLOPEDIA_CLASS_OTISS,Supreme Leader
+TEXT_ENCYCLOPEDIA_CLASS_OUROBOROS,Enhanced BOW
+TEXT_ENCYCLOPEDIA_CLASS_PALE_COMMANDER,The Pale Commander
+TEXT_ENCYCLOPEDIA_CLASS_PM,Prime Minister
+TEXT_ENCYCLOPEDIA_CLASS_ROTHAX,Vice Admiral
+TEXT_ENCYCLOPEDIA_CLASS_SCRAPS,Experimental Weapon
+TEXT_ENCYCLOPEDIA_CLASS_SERAXIS,Lord High Admiral
+TEXT_ENCYCLOPEDIA_CLASS_SHAY,Chairman of the Commerce Guild
+TEXT_ENCYCLOPEDIA_CLASS_SITH_APPRENTICE,Sith Apprentice
+TEXT_ENCYCLOPEDIA_CLASS_SLAYER,Bio-Organic Weapon
+TEXT_ENCYCLOPEDIA_CLASS_STRUCTURE_OSL_DS,Planetary Defense Station
+TEXT_ENCYCLOPEDIA_CLASS_SUPREME_ADMIRAL,Supreme Admiral
+TEXT_ENCYCLOPEDIA_CLASS_TANK_DIVISION,Elite Tank Division
+TEXT_ENCYCLOPEDIA_CLASS_THUNDER,Director of IOD
+TEXT_ENCYCLOPEDIA_CLASS_TIBANA_MINER,Capital Ship
+TEXT_ENCYCLOPEDIA_CLASS_UMBRELLA,Umbrella CEO
+TEXT_ENCYCLOPEDIA_CLASS_VICE_ADMIRAL,Vice-Admiral
+TEXT_ENCYCLOPEDIA_CLASS_VICEROY,Viceroy
+TEXT_ENCYCLOPEDIA_CLASS_WARDEN,Warden
+TEXT_ENCYCLOPEDIA_CLASS_WARMANDO,Crusader General
+TEXT_ENCYCLOPEDIA_CLASS_YEX,Lord General of The Royal Core
+TEXT_ENCYCLOPEDIA_CLASS_ZOE,Grand Director
+TEXT_EVENT_WARLORD_CHOICE_ARMADA,The Confederate Armada
+TEXT_EVENT_WARLORD_CHOICE_DENON,The Denon Hegemony
+TEXT_EVENT_WARLORD_CHOICE_HYPORI,The Hypori Confederacy
+TEXT_EVENT_WARLORD_CHOICE_IOD,Imperial Occult Division
+TEXT_EVENT_WARLORD_CHOICE_MANDALORE,Joenmen's Mandalore
+TEXT_EVENT_WARLORD_CHOICE_MARINES,The Caridan Authority
+TEXT_EVENT_WARLORD_CHOICE_NEMESIS,The Nemesis Imperium
+TEXT_EVENT_WARLORD_CHOICE_REBORN_ASCENDANCY,The Reborn Ascendancy
+TEXT_EVENT_WARLORD_CHOICE_ROYAL_CORE,The Royal Core
+TEXT_EVENT_WARLORD_CHOICE_SOVEREIGN_ORDER,The Sovereign Order
+TEXT_EVENT_WARLORD_CHOICE_TRIARCHY,The Triarchy
+TEXT_GOVERNMENT_EMPIRE_SSD_HERO_GYRO,Gyro (commands The End)
+TEXT_GOVERNMENT_EMPIRE_SSD_HERO_JOENMEEN,Joenmeen (commands Bellator Star Dreadnaught)
+TEXT_GOVERNMENT_EMPIRE_SSD_HERO_MOLA,Mola the Hutt (commands Bou'Halec Star Dreadnaught)
+TEXT_GOVERNMENT_EMPIRE_SSD_HERO_SERAXIS,Seraxis (commands Executor Star Dreadnaught)
+TEXT_GOVERNMENT_EMPIRE_SSD_HERO_SUHYLLE,Suhylle (commands Viscount Star Defender)
+TEXT_GOVERNMENT_EMPIRE_SSD_HERO_VULPE,Vixus Vulpe (commands Vengeance Star Dreadnaught)
+TEXT_GOVERNMENT_EMPIRE_TIER_1_REWARD_SERAXIS,Seraxis (Executor Star Dreadnaught)
+TEXT_GOVERNMENT_EMPIRE_TIER_2_REWARD_226,TX-226 (AAT)
+TEXT_GOVERNMENT_EMPIRE_TIER_2_REWARD_K94,TX-K94 (Munificent)
+TEXT_GOVERNMENT_EMPIRE_TIER_2_REWARD_LARISSA,Larissa (ISD-I)
+TEXT_GOVERNMENT_EMPIRE_TIER_2_REWARD_RASPUTIN,Wilhuff Rasputin (Tagge Battlecruiser)
+TEXT_GOVERNMENT_EMPIRE_TIER_2_REWARD_SLAYER,Slayer (Commando)
+TEXT_GOVERNMENT_EMPIRE_TIER_2_REWARD_TR3NCH,Tr3nch (Bulwark-III)
+TEXT_GOVERNMENT_EMPIRE_TIER_2_REWARD_VAAS,Noo Vaas (Economic)
+TEXT_GOVERNMENT_EMPIRE_TIER_2_REWARD_YEX,Yex (AT-AT)
+TEXT_GOVERNMENT_EMPIRE_TIER_4_REWARD_AMITY,Amity (CCVSD-II)
+TEXT_GOVERNMENT_EMPIRE_TIER_4_REWARD_CALHOON,Calhoon (Shell Hutt)
+TEXT_GOVERNMENT_EMPIRE_TIER_4_REWARD_CHISS,2x Chiss Phalanx Trooper Companies
+TEXT_GOVERNMENT_EMPIRE_TIER_4_REWARD_DEXFORD,Liam Dexford II (Aratech Battle Platform)
+TEXT_GOVERNMENT_EMPIRE_TIER_4_REWARD_ETH_FIN,Eth Fin (Heavy Minstrel Yacht)
+TEXT_GOVERNMENT_EMPIRE_TIER_4_REWARD_JANGLE,Dame Jangle (Jedi)
+TEXT_GOVERNMENT_EMPIRE_TIER_4_REWARD_MARSTON,Marston (Stormtrooper)
+TEXT_GOVERNMENT_EMPIRE_TIER_4_REWARD_MAX_REBO,Max Rebo (Economic/Sail Barge)
+TEXT_GOVERNMENT_EMPIRE_TIER_5_REWARD_AMEDDA,Mas Amedda (Economic)
+TEXT_GOVERNMENT_EMPIRE_TIER_5_REWARD_DESMOND,Desmond Solute (Procursator Star Destroyer)
+TEXT_GOVERNMENT_EMPIRE_TIER_5_REWARD_DURANTZ,Durantz (Royal Guard)
+TEXT_GOVERNMENT_EMPIRE_TIER_5_REWARD_GRAED,Graed (VSD-II)
+TEXT_GOVERNMENT_EMPIRE_TIER_5_REWARD_JASON,Jason Keider (AT-AT)
+TEXT_GOVERNMENT_LEGITIMACY_ABRIDON_REWARD_1,ViRago (Allegiance Battlecruiser)
+TEXT_GOVERNMENT_LEGITIMACY_ABRIDON_REWARD_2,Nick Jones (Economic)
+TEXT_GOVERNMENT_LEGITIMACY_BACARA_REWARD_1,Bacara (A6 Juggernaut)
+TEXT_GOVERNMENT_LEGITIMACY_BACARA_REWARD_2,4x Galactic Marine Platoons
+TEXT_GOVERNMENT_LEGITIMACY_BACARA_REWARD_3,Rothax (VSD-II)
+TEXT_GOVERNMENT_LEGITIMACY_GROUP_ABRIDON,[ Abridon Group Unlocked ] ViRago: The Sovereign Order is a joke. The Supreme Leader couldn't even hold Coruscant for more than a year before the New Republic retaliated. Hopefully you will fair better commander. 
+TEXT_GOVERNMENT_LEGITIMACY_GROUP_AMEDDA,[ The Grand Vizier Unlocked ] Mas Amedda: Both Sate Pestage and Ysanne Isard tried to have me arrested. I served Emperor Palpatine with loyalty, the same loyalty I may show the true ruler of the Empire. Is that true ruler you perhaps?
+TEXT_GOVERNMENT_LEGITIMACY_GROUP_BACARA,[ The Galactic Marines Corps Unlocked ] Bacara: I survived the clone wars. I survived the Galactic Civil War. With my allegiance, you might just survive this war alongside me.
+TEXT_GOVERNMENT_LEGITIMACY_GROUP_CALHOON,[ Calhoon Syndicate Unlocked ] Calhoon: Those pests in the Corporate Sector threw us out. Say, if you give us a place to stay, we can make it worth your while. Just as long as you are willing to excuse a slight increase in crime rates around here.
+TEXT_GOVERNMENT_LEGITIMACY_GROUP_DESMOND,[ Kessel Group Unlocked ] Desmond Solute: That scum Hissa will regret stealing my operations from me. I will kill that bastard! Will you help me for a generous reward?
+TEXT_GOVERNMENT_LEGITIMACY_GROUP_DEXFORD,[ The Exiled Warlord Unlocked ] Liam Dexford II: After my time with Mola I realise now I was wrong. Long live the Empire!
+TEXT_GOVERNMENT_LEGITIMACY_GROUP_DURANTZ,[ The Royal Guard Unlocked ] Durantz: You need protection? It is a good thing I am the best in the business.
+TEXT_GOVERNMENT_LEGITIMACY_GROUP_GRAED,[ Denon Remnants Unlocked ] Graed: After that traitor Sha Grande killed Lord High General Vulpe I have been without purpose. Perhaps you will restore my hope in the cause?
+TEXT_GOVERNMENT_LEGITIMACY_GROUP_JANGLE,[ Dame's Group Unlocked ] Dame Jangle: Hello young one, do you know where my nephew is? Don't mind my carer, they can be very grumpy.
+TEXT_GOVERNMENT_LEGITIMACY_GROUP_JASON,[ The Young General Unlocked ] Jason Keider: I may be young, but I am experienced. And in this line of work, experience outranks everything.
+TEXT_GOVERNMENT_LEGITIMACY_GROUP_LORONAR,[ Loronar Corporations Unlocked ] Loronar Representative: My superiors have requested we send over some representatives from our company as a gesture of good will. We hope we will continue to prosper together in this chaotic galaxy.
+TEXT_GOVERNMENT_LEGITIMACY_GROUP_REBO,[ Max Rebo's Group Unlocked ] Eth Fin: Hello there, Eth Fin here. I am looking for a new gig for my client a Mr Max Rebo. You up to host a legend? And give me some protection?
+TEXT_GOVERNMENT_LEGITIMACY_GROUP_ROYAL_CORE,[ The Royal Core Unlocked ] Lord General Yex: I apologise to intrude on you like this commander, but my family needs somewhere safe to stay. We are willing to help you with anything you need, just please help us. If not for me, for my daughter.
+TEXT_GOVERNMENT_LEGITIMACY_GROUP_SERAXIS,[ Warlord of the Unknown unlocked ] Seraxis: You have been recommended to me often commander. You will serve me well, for now we bring doom to the Rebel Alliance and their pitiful New Republic. Burn it all.
+TEXT_GOVERNMENT_LEGITIMACY_GROUP_TR3NCH,[ Hypori Group Unlocked ] Tr3nch: For years I was trapped in the darkness... chchchch... forgotten and deactivated. Now I will make the Galaxy remember me. The Unkillable Admiral returns.
+TEXT_GOVERNMENT_LEGITIMACY_GROUP_ZOE,[ The Directorate Unlocked ] Zoe Raddock: My brother may have screwed everything up for me while I was part of the Empire, but now I forge my own path.
+TEXT_GOVERNMENT_LEGITIMACY_LORONAR_REWARD_1,Crim (Corporate Representative)
+TEXT_GOVERNMENT_LEGITIMACY_LORONAR_REWARD_2,Rex Valiant (Torpedo Sphere)
+TEXT_GOVERNMENT_LEGITIMACY_LORONAR_REWARD_3,Bobb Deluxo (Immobilizer-418 Cruiser)
+TEXT_GOVERNMENT_LEGITIMACY_ZOE_REWARD_1,Zoe Raddock (Secutor Star Destroyer)
+TEXT_GOVERNMENT_LEGITIMACY_ZOE_REWARD_2,Lionx Fixx (Inquisitor)
+TEXT_GOVERNMENT_LEGITIMACY_ZOE_REWARD_3,Danyl (Shadowtrooper)
+TEXT_GROUND_UMBRELLA,Umbrella Corporation HQ
+TEXT_GROUP_DESCRIPTION_ABRIDON,After the Sovereign Order lost their hold on The Core, Admiral ViRago left the Order to return to his homeworld as the head of the Abridon Home Fleet. This led to ViRago and Governor Jones agreeing to side with who they believed stood the best chance of protecting them. They sided with various warlords before Abridon joined the New Republic and ViRago become a Republic admiral in 20ABY.
+TEXT_GROUP_DESCRIPTION_AMEDDA,After escaping a prison convoy, Mas Amedda searches the Galaxy for refuge with any Warlord that will take him. [ Grants Grand Vizier Mas Amedda (Economic) ]
+TEXT_GROUP_DESCRIPTION_APPRENTICE1,Take K'ton Darjz as Darth Narlia's apprentice [ Grants Darth Oblivion (Sith) ]
+TEXT_GROUP_DESCRIPTION_BACARA,A Veteran of the Clone Wars and the Galactic Civil War, Commander Bacara has full intent on surviving this war as well. This time, by allying himself with the winning side. [ Grants Commander Bacara (A6 Juggernaut), Sergeant Rothax (VSD-II), 4x Galactic Marine Platoons ]
+TEXT_GROUP_DESCRIPTION_BANK,The InterGalactic Banking Clan was one of the only Separatist organisations to not get closed down by the Empire after they realised they still needed their support for credits and loans. With San Hill dead, Corvax Lee took control as Bank Director. Many imperial Warlords attempted grand displays to get on Director Lee's good side but his distaste for imperials was clear. That is why he agreed to help reform the Separatist Council so hastily once the word was sent by Noo Vaas.
+TEXT_GROUP_DESCRIPTION_BELLOQ,Doctor Walter Belloq is an infamous Galactic Archeologist, specialising in Sith and Rakatan Artefacts. He is known for his brutal methods and having no limits to what he will do to get his hands on an Artefact.
+TEXT_GROUP_DESCRIPTION_CALHOON,The Calhoon Syndicate formed after Captain Marston and Crime Lord Calhoon teamed up in 4ABY. They set up in the Corporate Sector but after a while of robbing and making money, were forced out by Viceprex Ilm Vaz-Weplinn and now flee to any warlord that will host them. [ Marston (Stormtrooper) and Calhoon (Shell Hutt) ]
+TEXT_GROUP_DESCRIPTION_COMMERCE,The Commerce Guild joined the Trade Federation and Techno Union in fighting the Empire for a few years until eventually their leadership structure collapsed and many officials ran off with most of the money. Chairman Vun Shay was left to try and rebuild but was captured by the Empire. After his release by the New Republic, Shay took control of a rebuilt Commerce Guild after killing his brother, and immediately signed up when the call-to-arms arrived to join the Armada.
+TEXT_GROUP_DESCRIPTION_CORPORATE,With the CIS forces in chaos with most of their leaders dead, Vice-Magistrate Dani Paretta did all he could to keep the Remnant united. That was until Senator Voe Atell forced him to withdraw all Corporate Alliance weapons, droids and ships immediately. Senator Atell was held in an Imperial prison for many years for treason until 11ABY, when she was released by Tr3nch who was using Moff Xoseph's clearance codes to impersonate an Imperial Officer. Now receiving the Call-to-Arms from Noo Vaas, Magistrate Paretta and Senator Atell have reformed what was left of the Corporate Alliance to side with the Confederate Armada.
+TEXT_GROUP_DESCRIPTION_DESMOND,The Warden of Kessel roams the galaxy, looking for anyone to help reclaim his post from Grand Moff Hissa and offers a high reward for anyone that kills the Grand Moff and allows Desmond to reclaim his great fortune.[ Grants Warden Desmond Solute (Procursator Star Destroyer) ]
+TEXT_GROUP_DESCRIPTION_DEXFORD,After the death of the Warlord Mola and the arrest of Admiral Forx, Liam Dexford II made his return to the known galaxy. He now aims to rebuild his connections and reclaim the honour he lost after his exile. [ Grants Grand Moff Liam Dexford II (Aratech Battle Platform) ]
+TEXT_GROUP_DESCRIPTION_DURANTZ,After the death of Emperor Palpatine, Colonel Durantz went off to form his own security detail. He offers his protection services to any and all Warlord, as long as they pay him well. [ Grants Colonel Durantz (Royal Guard) ]
+TEXT_GROUP_DESCRIPTION_ENTENTE_JOENMEN,Formally ally Joenmen and his Mandalorians with the Imperial Occult Division and the Sovereign Order [ Grants IOD Priest Fortune (economic), General Del (AT-AT), Director Cassio Thunder (ISD-II), Grand Admiral Bassim (ISD-II), and Anaakin Skywalker (Dark Jedi General), Unlocks - Sovereign Stormtroopers ]
+TEXT_GROUP_DESCRIPTION_ENTENTE_OTISS,Formally ally Vario Otiss and his Sovereign Order with the Imperial Occult Division and Joenmen's Mandalorians [ Grants IOD Priest Fortune (economic), General Del (AT-AT), Director Cassio Thunder (ISD-II), General Loxaf Ku'un (Beskar AT-AT Walker) and Sector Al'verde Joen'men (economic), Unlocks - Mandalorian HARTs ]
+TEXT_GROUP_DESCRIPTION_ENTENTE_THUNDER,Formally ally Director Cassio Thunder and the IOD with Joenmen's Mandalorians and the Sovereign Order [ Grants Grand Admiral Bassim (ISD-II), Anaakin Skywalker (Dark Jedi General), General Loxaf Ku'un (Beskar AT-AT Walker) and Sector Al'verde Joen'men (economic), Unlocks - Sovereign Stormtroopers and Mandalorian HARTs ]
+TEXT_GROUP_DESCRIPTION_GRAED,Following the betrayal of Sha Grande and the death of Lord High General Vixus Vulpe, Admiral Graed fled the collapsing Hegemony. With no claim to the Imperial throne and unable to uphold Vulpe’s legacy, Graed placed his flagship, the “Ezio,” into mercenary service. Now an admiral-for-hire, he offers his experience and ship to those strong enough to command it.[ Grants Admiral Graed (VSD-II, Ezio) ]
+TEXT_GROUP_DESCRIPTION_HYPORI,After Supreme Admiral Tr3nch killed his previous master, Moff Xoseph, Tr3nch took command of his forces and plans to go Warlord. But first, he needs credits to build up his new Armada.[ Grants Supreme Admiral Tr3nch (Bulwark-III), TX-226 (AAT), TX-K94 (Munificent) ]
+TEXT_GROUP_DESCRIPTION_INQUISITORS,Train inquisitors from ex-inquisitorious forces and dark jedi that roam lost in the Galaxy [ Grants Zok "Hypno" Voidshade, Eli Clix, 2x Inquestor Companies ]
+TEXT_GROUP_DESCRIPTION_ISENGARD,Recruit the mysterious force user into your ranks, grants Isengard [ Lucrehulk Carrier ]
+TEXT_GROUP_DESCRIPTION_ISENGARD_MERGE,Reunite the Ring of Isengard and Isengard's Heart as one ship [ regrants Isengard ]
+TEXT_GROUP_DESCRIPTION_ISENGARD_SPLIT,Splits the Isengard into Isengard [ Lucrehulk Core Destroyer ] and The Isengard Ring [ Lucrehulk Battle Carrier ]
+TEXT_GROUP_DESCRIPTION_JANGLE,Dame Jangle has spent hundreds of years trapped alone on Dathomir. He was found by Commander Amity and now roams the galaxy with his only friend looking for his lost nephew. [ Grants Dame Jangle (Jedi) and Commander Amity (CCVSD-II) ]
+TEXT_GROUP_DESCRIPTION_JASON,With the collapse of the Hypori Confederacy and the rise of many other Warlord groups, General Jason Keider has very quickly found himself very alone. [ Grants General Jason Keider (AT-AT) ]
+TEXT_GROUP_DESCRIPTION_JO3N,Use the Cloning Facilities on Mandalore to create a clone of Joenmen: Grants Jo-3n (Experimental Victory-III Star Destroyer)
+TEXT_GROUP_DESCRIPTION_JOENMEEN,Use the Cloning Facilities on Mandalore to create a clone of Joenmen: Grants Joenmeen (Bellator Star Dreadnaught)
+TEXT_GROUP_DESCRIPTION_JOENMEN_ADMIN,Use the Cloning Facilities on Mandalore to create a clone of Joenmen: Grants Joen'men (Admin)
+TEXT_GROUP_DESCRIPTION_JOENMEN_HUTT_CONTRACT,By signing the Mando-Hutt Treaty, Joenmen gains access to various Hutt warships to be built into the Mandalorian Navy. [ Grants Gorlamma The Hutt (Economic) and Aalo the Hutt (Karabos Destroyer) ]
+TEXT_GROUP_DESCRIPTION_JOENMENN,With talk of immortality and cloning reports found in old imperial research, Joenmen has fitted a cloning station aboard the Kyr'amur. [ Grants Joenmenn (Acclamator-II) ]
+TEXT_GROUP_DESCRIPTION_KIT,Recruit Admiral Kit Ku'un to the Mandalorian Crusade [ Grants Admiral Kit Ku'un (Beskar Strike Cruiser) ]
+TEXT_GROUP_DESCRIPTION_LORONAR,A group of representatives and naval commanders from the Loronar Corporation. [ Grants Crim (Corporate Representative), Bobb Deluxo (Immobilizer-418), Rex Valiant (Torpedo Sphere) ]
+TEXT_GROUP_DESCRIPTION_LOXAF_UPGRADE,Upgrade General Loxaf Ku'un from AT-AT Walker to Beskar AT-AT Walker "Titan of Mandalore"
+TEXT_GROUP_DESCRIPTION_MOLA,When Mola fled from the Hutt Cartels, the Bou'Halec prototype was heavily damaged and requires extensive and expensive repairs.
+TEXT_GROUP_DESCRIPTION_NUKE,Construct an AstroNuke to be deployed to an enemy planet.
+TEXT_GROUP_DESCRIPTION_ORIBEVIK,Recruit General Or'dinii and gain access to the might Oribevik [ Grants Or'dinii (Oribevik) ]
+TEXT_GROUP_DESCRIPTION_OUROBOROS,Ouroboros is the height of Wesker's research. This will bring about the perfect super soldier for your army. [ Removes Albert Wesker, Grants Albert Wesker (Ouroboros) ]
+TEXT_GROUP_DESCRIPTION_OVERTHROW_JAD_XELAQ,Support Xelaq in his coup to overthrow Jad [ Removes Count Jad and Director Cain, Grants Grants Enforcer Vaxious (Karabos Destroyer), Captain Nefk (A9 Floating Fortress) and Syd (Bounty Hunter) ]
+TEXT_GROUP_DESCRIPTION_OVERTHROW_MOORE_JAD,Support Jad in his coup to overthrow Moore [ Removes King Moore and Admiral Suhylle, Grants Admiral Ulric Grant (ISD-II) and Commander Oyl (AT-AT), Upgrades Cain to Tagge Battlecruiser ]
+TEXT_GROUP_DESCRIPTION_OVERTHROW_MOORE_XELAQ,Support Xelaq in his coup to overthrow Moore [ Removes King Moore and Admiral Suhylle, Grants Enforcer Vaxious (Karabos Destroyer), Captain Nefk (A9 Floating Fortress) and Syd (Bounty Hunter) ]
+TEXT_GROUP_DESCRIPTION_OVERTHROW_XELAQ_JAD,Support Jad in his coup to overthrow Xelaq [ Removes King Xelaq and Captain Nefk, Grants Admiral Ulric Grant (ISD-II) and Commander Oyl (AT-AT), Upgrades Cain to Tagge Battlecruiser ]
+TEXT_GROUP_DESCRIPTION_REBIRTH1,Activate the Inhibitor Chip inside Joennmen and begin Operation Rebirth [ Removes Joennmen (Kyr'amur II) and Scraps (Battle droid), Grants Joenmen 2.0 (Cyborg Mand'alor), Banton (Kyr'amur II) and Loxaf Ku'un (AT-AT) ]
+TEXT_GROUP_DESCRIPTION_REBIRTH2,Use the Rebirth Lab in Joenmen's Palace to finish Operation Rebirth [ Removes Joenmen 2.0 (Cyborg Mand'alor), General Raz (Canderous Tank) and Prime Minister Aither Fett (Administrator), Grants Joenmen Reborn (ISD-III Kyr'amur III), Prime Minister Katie (Administrator), Captain Chloe Ordo (Tector Star Destroyer), Gold Division (Canderous Tank Team) ]
+TEXT_GROUP_DESCRIPTION_REBO,After surviving Jabba's Sail Barge and being rescued by Eth Fin, the duo now travel the galaxy doing gigs and making credits as they go.
+TEXT_GROUP_DESCRIPTION_RESERVES,General Kalani has been in hiding ever since his last appearance on Agamar. He has been roaming the galaxy, gathering any CIS remnants he can find and reactivating lost warehouses of battle droids to fight the Empire. Now with Admiral Tr3nch's return and the Confederate Armada formed, General Kalani offers his expertise and experience to help fight the Empire.
+TEXT_GROUP_DESCRIPTION_RETURN_MOORE,Support King Moore's return to the throne of Mon Calamari [ Removes current leader, Grants King Moore (Home One Class Cruiser), Grand Admiral Suhylle (Viscount SSD), General Altoss (B5 Juggernaut) ]
+TEXT_GROUP_DESCRIPTION_ROYAL_CORE,The Royal Core were a family of nobles from Coruscant. They were forced to flee when Sate Pestage took command of the Empire and have since been travelling aboard the Tagge Battlecruiser "The Royal Core" which was provided for them by their good friend Grand Moff Rasputin. [ Grants Rasputin (Tagge Battlecruiser), Larissa (ISD-I), Yex (A5 Juggernaut), Slayer (Commando) ]
+TEXT_GROUP_DESCRIPTION_SERAXIS,Arriving from the Unknown Regions, Lord High Admiral Seraxis returns to the Galaxy looking for revenge against the Rebels that had caused his fleet to become lost to the stars. Seraxis thrives off of hate and brings his vengeance with the Conqueror. [ Grants Lord High Admiral Seraxis (Executor Star Dreadnaught) ]
+TEXT_GROUP_DESCRIPTION_TECHNO,With Noo Vaas serving as Tr3nch's Diplomat and Right Hand, the duty of running the Techno Union has fallen onto the shoulders of the heir to Wat Tambor, Gaz Tambor. After receiving the Call-to-Arms from Noo Vaas, Foreman Tambor rallied all military forces he could to serve the Separatist forces once more.
+TEXT_GROUP_DESCRIPTION_TERMINUS,Build the A6 Juggernaut "House of Gyro" and upgrade Father Terminus to command it
+TEXT_GROUP_DESCRIPTION_TFR,After assassinating Vixus Vulpe and defeating Commander Dec, Sha Grande joined Viceroy Kallous Techt in reforming the Trade Federation properly, under their own banner and not the control of the Denon Hegemony. Now they both answer Tr3nch's call to reunite the Separatist Council.
+TEXT_GROUP_DESCRIPTION_UMBRELLA,Sign the contract with Umbrella Corporations to fund their research and host their HQ. [ grants Albert Wesker (CEO), unlocks Umbrella Corporations HQ ]
+TEXT_GROUP_DESCRIPTION_VULPE,After years of rising up the power level in the galaxy, Vixus Vulpe has acquired the Vengeance Class Star Dreadnaught "Empire's Spear"
+TEXT_GROUP_DESCRIPTION_WARMANDO,Have Joenmen's scientists create a Crusader [ Grants Crusader General Soldier-0047 (Infantry) ]
+TEXT_GROUP_DESCRIPTION_ZOE,Grand Director Zoe Raddock runs her spy ring and shadow empire out of her command ship "The Observer." After the Emperor's death she broke away from the ISB, taking assets from the Inquisitorious and other branches of Imperial Security to build her own secret service, The Directorate.[ Grants Grand Director Zoe Raddock (Secutor Star Destroyer), Lionx Fixx (Inquisitor), Danyl (Shadowtrooper) ]
+TEXT_GROUP_NAME_ABRIDON,Abridon Group
+TEXT_GROUP_NAME_AMEDDA,The Grand Vizier
+TEXT_GROUP_NAME_APPRENTICE1,Train Apprentice: Darth Oblivion
+TEXT_GROUP_NAME_BACARA,The Galactic Marines Corps
+TEXT_GROUP_NAME_BANK,InterGalactic Banking Clan
+TEXT_GROUP_NAME_BELLOQ,Recruit Walter Belloq
+TEXT_GROUP_NAME_CALHOON,The Calhoon Syndicate
+TEXT_GROUP_NAME_COMMERCE,Commerce Guild
+TEXT_GROUP_NAME_CORPORATE,The Corporate Alliance
+TEXT_GROUP_NAME_DESMOND,Kessel Group
+TEXT_GROUP_NAME_DEXFORD,The Exiled Warlord
+TEXT_GROUP_NAME_DURANTZ,The Royal Guard
+TEXT_GROUP_NAME_ENTENTE,Form the Entente
+TEXT_GROUP_NAME_GRAED,Denon Remnants
+TEXT_GROUP_NAME_HYPORI,Hypori Group
+TEXT_GROUP_NAME_INQUISITORS,Train Inquisitors
+TEXT_GROUP_NAME_ISENGARD,Recruit Isengard
+TEXT_GROUP_NAME_ISENGARD_MERGE,Merge the Heart and Ring of Isengard back together
+TEXT_GROUP_NAME_ISENGARD_SPLIT,Split the Isengard into the Core and Ring
+TEXT_GROUP_NAME_JANGLE,Dame's Group
+TEXT_GROUP_NAME_JASON,The Young General
+TEXT_GROUP_NAME_JO3N,Joenmen Clone: Jo-3n
+TEXT_GROUP_NAME_JOENMEEN,Joenmen Clone: Joenmeen
+TEXT_GROUP_NAME_JOENMEN_ADMIN,Joenmen Clone: Joen'men
+TEXT_GROUP_NAME_JOENMEN_HUTT_CONTRACT,Sign the Mando-Hutt Treaty
+TEXT_GROUP_NAME_JOENMENN,Clone Joenmen
+TEXT_GROUP_NAME_KIT,Recruit Admiral Kit
+TEXT_GROUP_NAME_LORONAR,Loronar Corporate Representatives
+TEXT_GROUP_NAME_LOXAF_UPGRADE,Upgrade Loxaf Ku'un
+TEXT_GROUP_NAME_MOLA,Repair Bou'Halec Prototype
+TEXT_GROUP_NAME_NUKE,Build AstroNuke
+TEXT_GROUP_NAME_ORIBEVIK,Recruit Or'dinii
+TEXT_GROUP_NAME_OUROBOROS,Research: Project Ouroboros
+TEXT_GROUP_NAME_OVERTHROW_JAD_XELAQ,Support Xelaq's Coup
+TEXT_GROUP_NAME_OVERTHROW_MOORE_JAD,Support Jad's Coup
+TEXT_GROUP_NAME_OVERTHROW_MOORE_XELAQ,Support Xelaq's Coup
+TEXT_GROUP_NAME_OVERTHROW_XELAQ_JAD,Support Jad's Coup
+TEXT_GROUP_NAME_REBIRTH1,Start Operation Rebirth
+TEXT_GROUP_NAME_REBIRTH2,Initiate Operation Rebirth Part 2
+TEXT_GROUP_NAME_REBO,The Max Rebo Group
+TEXT_GROUP_NAME_RESERVES,Reactivate General Kalani
+TEXT_GROUP_NAME_RETURN_MOORE,Support King Moore's Return
+TEXT_GROUP_NAME_ROYAL_CORE,The Royal Core
+TEXT_GROUP_NAME_SERAXIS,Warlord of the Unknown Regions
+TEXT_GROUP_NAME_TECHNO,Techno Union Remnants
+TEXT_GROUP_NAME_TERMINUS,Build The House of Gyro [ A6 Juggernaut ]
+TEXT_GROUP_NAME_TFR,The Trade Federation Remnant
+TEXT_GROUP_NAME_UMBRELLA,Umbrella Corporations Contract
+TEXT_GROUP_NAME_VULPE,Upgrade Vixus Vulpe to Vengeance Star Dreadnaught
+TEXT_GROUP_NAME_WARMANDO,Build a Crusader
+TEXT_GROUP_NAME_ZOE,The Directorate
+TEXT_HERO_226,TX-226
+TEXT_HERO_AALO,Aalo the Hutt
+TEXT_HERO_AITHER,Aither Fett
+TEXT_HERO_ALTOSS,Altoss
+TEXT_HERO_AMEDDA,Mas Amedda
+TEXT_HERO_AMITY,Amity
+TEXT_HERO_ANAAKIN_SKYWALKER,Anaakin Skywalker
+TEXT_HERO_ATELL,Voe Atell
+TEXT_HERO_BACARA,Bacara
+TEXT_HERO_BANTON,Banton
+TEXT_HERO_BASSIM,Bassim
+TEXT_HERO_BELLOQ,Walter Belloq
+TEXT_HERO_BLANKE,Le Blanke
+TEXT_HERO_BOBB,Bobb Deluxo
+TEXT_HERO_BRUZE,Bruze
+TEXT_HERO_CAIN,Vincent Cain
+TEXT_HERO_CALHOON,Calhoon
+TEXT_HERO_CHLOE,Chloe Ordo
+TEXT_HERO_COGG,Cogg
+TEXT_HERO_COL'LAXI,Col'laxi
+TEXT_HERO_CORRCK,Vix Corrck
+TEXT_HERO_CORVAX,Corvax Lee
+TEXT_HERO_CRALL,Crall Ku'un
+TEXT_HERO_CRIM,Crim
+TEXT_HERO_CROW,Crow
+TEXT_HERO_DALIA,Dalia Kryze
+TEXT_HERO_DANNI,Darth Narlia
+TEXT_HERO_DANYL,Danyl
+TEXT_HERO_DARTH_JADE,Darth Jade
+TEXT_HERO_DARTH_ORDER,Darth Order
+TEXT_HERO_DARTH_RAVAGER,Darth Ravager
+TEXT_HERO_DEC,Dec
+TEXT_HERO_DEL,Del Calibb
+TEXT_HERO_DESMOND,Desmond "Warden" Solute
+TEXT_HERO_DOMA,Doma The Loyal
+TEXT_HERO_DURANTZ,Durantz
+TEXT_HERO_ED3Q7,ED-3Q7
+TEXT_HERO_ELI,Eli Clix
+TEXT_HERO_ELLIE,Ellie-Mae Theriaxan
+TEXT_HERO_ETH_FIN,Eth Fin
+TEXT_HERO_FATHER,Father Terminus
+TEXT_HERO_FORTUNE,Fortune
+TEXT_HERO_FORX,Loxaf'orxl'vans
+TEXT_HERO_GAZ_TAMBOR,Gaz Tambor
+TEXT_HERO_GHOST_DIVISION,Gold Division
+TEXT_HERO_GORLAMMA,Gorlamma the Hutt
+TEXT_HERO_GRAED,Graed
+TEXT_HERO_GRANDE,Sha Grande
+TEXT_HERO_GYRO,Gyro
+TEXT_HERO_HYPNO,Zok "Hypno" Voidshade
+TEXT_HERO_ISENGARD,Isengard
+TEXT_HERO_ISENGARD_BODY,The Isengard Ring
+TEXT_HERO_JAD,Jad
+TEXT_HERO_JANGLE,Dame Jangle
+TEXT_HERO_JASON,Jason Keider
+TEXT_HERO_JO3N,Jo-3n
+TEXT_HERO_JOENMEEN,Joenmeen
+TEXT_HERO_JOENMEN,Joenmen
+TEXT_HERO_JOENMEN_ADMIN,Joen'men
+TEXT_HERO_JOENMEN_REBORN,Joenmen Reborn
+TEXT_HERO_JOENMEN2,Joenmen 2.0
+TEXT_HERO_JOENMENN,Joenmenn
+TEXT_HERO_JOENNMEN,Joennmen
+TEXT_HERO_K94,TX-K94
+TEXT_HERO_KALANI,Kalani
+TEXT_HERO_KATIE,Katie
+TEXT_HERO_KIT,Kit Ku'un
+TEXT_HERO_KOR_AN,Kor An
+TEXT_HERO_LARISSA,Larissa of The Royal Core
+TEXT_HERO_LAWMAN,Quorix "The Lawman" Ordo
+TEXT_HERO_LAZARUS,Lazarus
+TEXT_HERO_LIAM,Liam Dexford II
+TEXT_HERO_LIONX,Lionx Fixx
+TEXT_HERO_LIX,Lix Granv Ulria
+TEXT_HERO_LOCK,Lock
+TEXT_HERO_LORD_CLOVIS,Clovis
+TEXT_HERO_LORRUN,Josh Lorrun
+TEXT_HERO_LOXAF,Loxaf Ku'un
+TEXT_HERO_MARSTON,Marston
+TEXT_HERO_MAX_REBO,Max Rebo
+TEXT_HERO_MOLA,Mola The Hutt
+TEXT_HERO_MOLARK,Molark
+TEXT_HERO_MONEYMAN,Moneyman
+TEXT_HERO_MONRA,Monra Kix
+TEXT_HERO_MOORE,Moore Fal-Char
+TEXT_HERO_MUZU,Muzu
+TEXT_HERO_NEFK,Nefk
+TEXT_HERO_NICK_JONES,Nick Jones
+TEXT_HERO_NUKEFIVE,N5-RE9
+TEXT_HERO_NUKEFOUR,N4-GR8
+TEXT_HERO_NUKEONE,N1-D5
+TEXT_HERO_NUKETHREE,N3-Q9
+TEXT_HERO_NUKETWO,N2-R2
+TEXT_HERO_OBLIVION,Darth Oblivion
+TEXT_HERO_ORDINII,Or'dinii
+TEXT_HERO_ORDO,Kiz Ordo
+TEXT_HERO_OTISS,Vario Otiss
+TEXT_HERO_OYL,Oyl
+TEXT_HERO_PARETTA,Dani Paretta
+TEXT_HERO_RADDOCK,Max Raddock
+TEXT_HERO_RASPUTIN,Wilhuff Rasputin
+TEXT_HERO_RAZ,Raz
+TEXT_HERO_ROTHAX,Rothax
+TEXT_HERO_SCRAPS,Scraps
+TEXT_HERO_SERAXIS,Seraxis
+TEXT_HERO_SHIV,Shiv Loraxxae
+TEXT_HERO_SIEV_SONNG,Siev Sonng
+TEXT_HERO_SLAYER,Slayer
+TEXT_HERO_STOCK,Stock
+TEXT_HERO_SUHYLLE,Suhylle
+TEXT_HERO_SYD,Syd
+TEXT_HERO_TARR,Davik Tarr
+TEXT_HERO_TECHT_FOX,Kallous Techt
+TEXT_HERO_THUNDER,Cassio Thunder
+TEXT_HERO_TIBANA_MINER,The Tibana Miner
+TEXT_HERO_TR3NCH,Tr3nch
+TEXT_HERO_ULRIC_GRANT,Ulric Grant
+TEXT_HERO_VAAS,Noo Vaas
+TEXT_HERO_VALIANT,Rex Valiant
+TEXT_HERO_VAXIOUS,Vaxious
+TEXT_HERO_VIRAGO,ViRago
+TEXT_HERO_VIRLO,Virlo Madone
+TEXT_HERO_VULPE,Vixus Vulpe
+TEXT_HERO_VUN_SHAY,Vun Shay
+TEXT_HERO_WARMANDO,Soldier-0047
+TEXT_HERO_WESKER,Albert Wesker
+TEXT_HERO_WESKER_OUROBOROS,Albert Wesker (Ouroboros)
+TEXT_HERO_XELAQ,Xelaq The Fearless
+TEXT_HERO_XOSEPH,Xoseph
+TEXT_HERO_YEX,Yex of The Royal Core
+TEXT_HERO_ZOE,Zoe Raddock
+TEXT_NOTE,Put text changes for submods here
+TEXT_OBJECT_STAR_SYSTEM_BESPIN,Bespin
+TEXT_OBJECT_STAR_SYSTEM_CARIDA,Carida
+TEXT_OBJECT_STAR_SYSTEM_CHANDRILA,Chandrila
+TEXT_OBJECT_STAR_SYSTEM_CORUSCANT,Coruscant
+TEXT_OBJECT_STAR_SYSTEM_DATHOMIR,Dathomir
+TEXT_OBJECT_STAR_SYSTEM_DENON,Denon
+TEXT_OBJECT_STAR_SYSTEM_MANDALORE,Mandalore
+TEXT_OBJECT_STAR_SYSTEM_MUUNILINST,Muunilinst
+TEXT_OBJECT_STAR_SYSTEM_OLYMPUS,Olympus
+TEXT_OBJECT_STAR_SYSTEM_TULPAA,Tulpaa
+TEXT_OBJECT_STAR_SYSTEM_UMBARA,Umbara
+TEXT_OSL_DS,Orbital Superlaser Defense Station
+TEXT_PLANET_INFO_OLYMPUS_FAUNA,Unknown
+TEXT_PLANET_INFO_OLYMPUS_HISTORY,Unknown
+TEXT_PLANET_INFO_OLYMPUS_POPULATION,Unknown
+TEXT_PROTEUS_DESCRIPTION_ARMADA,With Moff Xoseph out the way and plenty of credits secured, The Tr3nch AI has gathered his forces and secured Muunilinst, aiming to make it the New Capital of the Confederacy of Independent Systems. Now, the Tr3nch AI reaches out to his old allies, hoping to reform the Separatist Council and wage a new War against the Republic, the Empire, and anyone else that stands in his way.
+TEXT_PROTEUS_DESCRIPTION_DENON,The Denon Hegemony was formed almost immediately after the death of The Emperor by Grand Moff Vixus Vulpe and his allies on Denon and Chardaan. Vulpe believes  Pestage is a weak leader and can only be replaced by someone like himself. With an army led by a secret force user and funded by the Trade Federation, Vulpe's Denon Hegemony is one of the more dangerous warlord groups with eyes on the throne of the Empire.
+TEXT_PROTEUS_DESCRIPTION_HYPORI,Moff Xoseph was stationed on Hypori ever since the end of the Clone Wars, taking care of a secret project on behalf of the Emperor. Now with Palpatine out of the picture, Xoseph sets his eyes on the throne of the Empire. And at his side is the most feared Admiral of the CIS reborn.
+TEXT_PROTEUS_DESCRIPTION_IOD,The Imperial Occult Division was formed to explore and research and understand the mystical and magical and mythology of the galaxy through ancient relics, artefacts and ruins. However, they may have pushed too deep as the new Cult of Gyro forms within their ranks, led by the mysterious Father Terminus.
+TEXT_PROTEUS_DESCRIPTION_MANDALORE,After the removal of Warlord Zsinj, Joenmen has returned to rule Mandalore and has set his sights on the throne of the late Emperor.
+TEXT_PROTEUS_DESCRIPTION_MARINES,After years of Civil War and fighting around, Commander Bacara and his galactic marines have managed to successfully secure the Imperial Academy World of Carida. With the world under their control, Bacara sets his eyes on forming a new militant government under his direct command.
+TEXT_PROTEUS_DESCRIPTION_NEMESIS,Upon her return to the Galaxy, Narlia declared herself new Lady of the Sith and titled herself Darth Narlia. With a team of Nightsisters, Imperials, and cultists, she now sets her eyes on the throne of the Empire. But first, she needs an apprentice.
+TEXT_PROTEUS_DESCRIPTION_REBORN_ASCENDANCY,A small warlord state founded in the Unknown Regions hosting a number of exiled Warlords united by revenge.
+TEXT_PROTEUS_DESCRIPTION_ROYAL_CORE,The Royal Core have been on the run from the Empire since Pestage took over, but now they are ready to settle down and reclaim what territory they lost, with Rasputin convincing Yex to set his eyes on the throne of the Empire.
+TEXT_PROTEUS_DESCRIPTION_SOVEREIGN_ORDER,The Sovereign Order is a small remnant of Imperial Forces all standing behind Supreme Leader Vario Otiss, a Palpatine clone/impersonator/body double who claims he is the true Emperor and the one who died over Endor was a fake.
+TEXT_PROTEUS_DESCRIPTION_TRIARCHY,An alliance of three Noble warlords united under the King of Mon Calamari with plans to rule the Galaxy, with or without what is left of the crumbling Empire.
+TEXT_SUMMON_GYRO,Father Terminus: The time has come! All hail Gyro, God of Reality and our Lord and Saviour!
+TEXT_SUMMON_GYRO_2,Father Terminus: Lord Gyro is free! My lord we have followed your commands and set you free from your prison!
+TEXT_SUMMON_GYRO_3,Lazarus: Father, Priest Fortune... We have been tricked! [ Priest Fortune has been killed ]
+TEXT_SUMMON_GYRO_4,Father Terminus: We do not question the will of Lord Gyro Lazarus! Lazarus? [ Priest Lazarus has been killed ]
+TEXT_SUMMON_GYRO_5,Father Terminus: My Lord please... We have done as you asked, you promised us a reward, to bring us to the promised lands! We worship... [ Father Terminus has been killed ]
+TEXT_SUMMON_GYRO_6,Director Thunder: The madman did it... [ Gyro, God of Reality, now commands the IOD and has returned to the galaxy in command of The End ]
+TEXT_TOOLTIP_226,A Tactical Droid Commander that was reactivated by Moff Xoseph alongside the Tr3nch AI. TX-226 would assist in the assassination of Moff Xoseph and serve as part of the strike team to liberate Noo Vaas from a New Republic prison.
+TEXT_TOOLTIP_AALO,Cousin to Gorlamma the Hutt, Aalo the Hutt was sent to oversee the Mando-Hutt Treaty signing and ensure the Mandalorians did not attempt a betrayal. Once the treaty was signed, Aalo joined the Mandalorian navy as a show of goodwill and friendship, but also to try and work his way into running an ISD-III. Towards the end of 13ABY, Aalo attempted to break away and steal the Kyr'amur II from Banton so he could sell the ship to the Empire, but was eventually captured. Aalo was handed back over to the Hutt council where he would be executed for betraying the Cartel in 14ABY.
+TEXT_TOOLTIP_AAT_COMPANY,3x AAT
+TEXT_TOOLTIP_AITHER,Aither was one of the Mandalorians chosen by Joenmen to join the exhibition to find the Darksaber. They used a number of criminal connections across the galaxy to give them leads and an advantage. After Joenmen's successful takeover of Mandalore, Aither was made Prime Minister as a reward for their loyalty.
+TEXT_TOOLTIP_ALTOSS,General Altoss served under the Separatists for the first year of the Clone Wars before defecting to join the Republic. This led to him preventing a large CIS invasion and he was promoted to Captain. He later joined the Empire but was assigned to Mon Calamari for years, being demoted to a sergeant, before then supporting King Moore and becoming a General in the Triarchy under the new King of Mon Calamari.
+TEXT_TOOLTIP_AMEDDA,Mas Amedda served as Palpatine's top advisor from the moment Palpatine was elected Chancellor to his death in 4ABY. Grand Vizier Mas Amedda was on Coruscant when the Emperor was killed and was immediately arrested by Emperor Sate Pestage. Ysanne Isard broke Amedda out of prison to get him to help her overthrow Pestage. Amedda agreed, but was betrayed by Isard as she ordered her stormtroopers to arrest Mas immediately after Pestage was removed from power. While en-route to a prison facility, the convoy was attacked by the New Republic and Amedda was able to steal a tie-fighter and flee to the Outer Rim in hopes of finding sanctuary with one of the many warlords.
+TEXT_TOOLTIP_AMITY,Commander Amity was an Imperial from the Maldrood sector. After Treuten Teradoc laid his claim and took over the sector with The Greater Maldrood, Amity took their Crimson VSD-II and fled to Dathomir. There they found Dame Jangle and rescued the deranged man, promising to help him find his nephew. Now Amity roams the galaxy lending use of their ship to anyone with credits and a place to settle.
+TEXT_TOOLTIP_ANAAKIN_SKYWALKER,A clone of the great Anakin Skywalker that was produced in secret by the late Emperor. Anaakin Skywalker holds the tactical genius and force power held by Anakin Skywalker and was created to be trained and deployed by the Emperor if Darth Vader was to fall in battle. As Vader and Palpatine were both killed above Endor, Vario Otiss and Bassim sent out a search team to locate the lost Anakin clone, and eventually convinced him to join the Sovereign Order as Vario's apprentice and military General.
+TEXT_TOOLTIP_ATAT_KALANI_DEPLOY,Deploys: 1x B1 Battle Droid Squad
+TEXT_TOOLTIP_ATAT_MANDALORIAN_DEPLOY,Deploys: 1x Mandalorian Soldier Squad
+TEXT_TOOLTIP_ATAT_MOVE,Speed: 0.50 | Turn: 2.5 
+TEXT_TOOLTIP_ATELL,The Senator that represented the Corporate Alliance in the Separatist Council. After the collapse of the CIS forces and the massacre of their leadership on Mustafar, Voe Atell ordered that Vice-Magistrate Dani Paretta withdraw all Corporate Alliance forces and support from the Separatist Remnant and then surrendered herself to the Empire as part of a plea deal that resulted in the safety of her family. She was locked away until 11ABY, when Admiral Tr3nch broke her out of prison using stolen Imperial clearance codes. After her release, she spent a year gathering Corporate Alliance forces and building up to support Tr3nch's Confederate Armada.
+TEXT_TOOLTIP_BACARA,Commander Bacara of the Galactic Marines was a ruthless commander in the Grand Army of the Republic, and following the formation of the Empire led multiple missions to hunt down any remaining Separatist forces. Many attempts were made to replace Bacara as head of the Galactic Marines and all failed, with most not passing the training, being killed in battle, or being killed by Bacara himself. Now, with the fall of the Empire, Bacara and his loyal marines reach out and offer their services to whoever proves their worth as the New Emperor.
+TEXT_TOOLTIP_BACARA_LEADER,After fighting in the Imperial Civil War for years, Commander Bacara has reinvented himself as High President of Carida and has taken command of the Officer Academy situated on the planets surface. Now, the clone commander aims to build up an entire militant government based out of Carida and reclaim his title as the best military leader the galaxy has to offer.
+TEXT_TOOLTIP_BACARA_SPECIAL,Commander Bacara can train Galactic Marine Platoons when in orbit
+TEXT_TOOLTIP_BANTON,Banton was one of the few Mandalorians that was loyal to the Empire alongside his brother Joenmen, but while his brother was more invested in science and developing weapons, Banton was more invested in using weapons and commanding soldiers. Banton served as an Admiral in the Imperial Navy for years and retired to Mandalore after Palpatine fell. Banton watched as Joenmen built up his Empire and was devastated when rumours spread of his death, but when Joenmen returned he granted Banton command of the Kyr'amur II and position of Admiral in the Mandalorian Navy.
+TEXT_TOOLTIP_BASSIM,Grand Admiral Bassim was at the Battle of Endor, where he witnessed the destruction of the Death Star II. He retreated with some allies to Bespin with intent to take over the Tibana Gas production, and in the process ran into Vario Otiss. The Grand Admiral supported Otiss' claim to the throne and assisted in setting up a small holding in the sector.
+TEXT_TOOLTIP_BASSIM_RESPAWN,Respawns after death into: ISD-I, Independence
+TEXT_TOOLTIP_BASSIM_SPECIAL,Can be upgraded to: Devastator-Class Battleship, The Devastator
+TEXT_TOOLTIP_BASSIM_UPGRADE,Change Grand Admiral Bassim's flagship from The Tibana Miner (ISD-II) to The Devastator (Devastator-Class Battleship)
+TEXT_TOOLTIP_BELLOQ,The Infamous Archeologist from Ghorman, Professor Walter Belloq, served as a private archeologist since before the Clone Wars. During the time of Palpatine, Belloq would seek out many rare artefacts of Sith and Ratakan descent, including temples, holocrons, lightsabers, and more. Exposure to these artefacts eventually sent Belloq down the path of the Dark Side, however he was not force sensitive. To solve this issue Belloq made use of an artefact called The Ark of Eden, a small box that fits around his waist that he can harness and simulate different force powers. For years Belloq has had The Ark, but he has not yet learnt of the ritual to fully open it, until now.
+TEXT_TOOLTIP_BELLOQ_SPECIAL,When in Orbit: Belloq can open the Ark of Eden using an ancient Ritual
+TEXT_TOOLTIP_BESKAR_ATAT,A modified variant of the AT-AT walker, designed by General Loxaf Ku'un. This variant is plated with beskar, making it close to indestructible in many scenarios. The Walker is filled with Mandalorian soldiers ready to deploy and fight at any moment and guarantees victory 9/10.
+TEXT_TOOLTIP_BESKAR_ATAT_HEALTH,Health: 1600 (Beskar Heavy Vehicle)
+TEXT_TOOLTIP_BESKAR_GALLEON,The Beskar Plated Galleon was created with the idea of making a sort of mobile repair station that could take a lot of fire and repair ships in the midst of battle without the risk of losing the Galleon. Only one was ever made before the Beskar Weaponization Program was shut down, and the Beskar Plated Galleon was taken by Clan Beskk to join their fleet that served under Admiral Kit Ku'un.
+TEXT_TOOLTIP_BESKAR_GALLEON_HULL,Hull: 6000 (Beskar Plated Frigate) 
+TEXT_TOOLTIP_BESKAR_NEBULON_B,The Beskar Plated Nebulon-B Frigate was another experiment by Clan Beskk under the supervision of Kit Ku'un. The prototype was the only one to finish production before Joenmen shut down the Beskar Weaponization Program, and the ship joined the Clan Beskk fleet that was led by Admiral Kit Ku'un.
+TEXT_TOOLTIP_BESKAR_NEBULON_B_HULL,Hull: 6000 (Beskar Plated Frigate) 
+TEXT_TOOLTIP_BESKAR_QUASAR,An adaptation of the Quasar made by Clan Beskk as part of the Beskar Weaponization Program. Only two were built before the program naval program was shut down by Joenmen due to public opinion. The Beskar Plated Quasar's were both added to the Clan Beskk fleet that would operate as an escort to the Beskar Strike Cruiser commanded by Admiral Kit Ku'un.
+TEXT_TOOLTIP_BESKAR_QUASAR_HULL,Hull: 6000 (Beskar Plated Frigate) 
+TEXT_TOOLTIP_BESKAR_STRIKE_CRUISER_HULL,Hull: 6000 (Beskar Plated Frigate)
+TEXT_TOOLTIP_BLANKE,Commander Le Blanke, also known as The Pale Commander, was a ruthless commander stationed on Ghorman, Kashyyyk, Bothawui and more. Le Blanke was brutal with his methods to subdue resistance which led to him being very high on the rebel's hitlist, yet no one knew his real name meaning he was close to impossible to track down. Eventually the Pale Commander was found by Grand Admiral Bassim, leading to him joining the Sovereign Order after the death of Professor Belloq.
+TEXT_TOOLTIP_BOBB,Bobb Deluxo is an engineer who works for Loronar Corporations. When the Empire collapsed, Bobb was given command of the Immobilizer-418 Cruiser "Restrictor" and enlisted into the Loronar Private Fleet to defend Loronar space and assets from pirates.
+TEXT_TOOLTIP_BRUZE,Bruze was a Commander in the Imperial Stormtrooper corps who was one of the many officers at the training academy on Carida. When the Empire collapsed, Bruze went off on a small journey to see the galaxy and visit family on Tatooine. Eventually Bruze would go back into service and would offer his assistance in training the Sovereign Stormtroopers for the Sovereign Order.
+TEXT_TOOLTIP_BUILDLIMIT_BESKAR,Build Limit: 2 | Lifetime: Infinite
+TEXT_TOOLTIP_BUILDLIMIT_ISDIII,Build Limit: 3 | Lifetime: 3
+TEXT_TOOLTIP_BUILDLIMIT_VSDIII,Build Limit: 2 | Lifetime: 2
+TEXT_TOOLTIP_CAIN,Vincent Cain served as one of the Directors of the ISB around 3ABY. After failing to stop a rebel assassination plot, Director Cain was sent to oversee the Outer Rim territories as a punishment which eventually led to him going to his homeworld of Serenno. He teamed up with Count Jad to hunt Rebel forces in the sector but when Zsinj staked his claim to the land and Jad fled, Cain was captured and imprisoned by Zsinj until his release was negotiated by King Xelaq.
+TEXT_TOOLTIP_CALHOON,A Hutt from Ryloth, Calhoon was arrested by Captain Marston and his squad after a credit heist gone wrong. For years Calhoon was held as a prisoner, but when the Empire collapsed and Palpatine fell, the Hutt was released by Marston. Calhoon used Marston to set up a new syndicate in the Corporate Sector, until they were uprooted by Viceprex Ilm Vaz-Weplinn and forced to flee.
+TEXT_TOOLTIP_CAPABILITY_NUKE,Can detonate in the orbit of a planet via research option
+TEXT_TOOLTIP_CHLOE,Chloe Ordo is the daughter of Kiz Ordo and heir of Clan Ordo. She was only 17 when Kiz Ordo went on his exhibition with Joenmen and was 21 when she was promoted to the rank of Captain in the Mandalorian Navy and given command of the Tector Star Destroyer "Fated Lover" alongside a small fleet. Chloe was romantically engaged with Katie a year before her election to Prime Minister. This made Kiz Ordo happy, and Clan Ordo and Clan Joenmen met to discuss the future of the two.
+TEXT_TOOLTIP_COGG,CC-3099, Commander Cogg, served in the Grand Army of the Republic as a naval commander under Tarkin. After Tarkin died, Cogg moved around various fleets and served in the Battle of Endor. His Venator was damaged and he jumped to hyperspace before the battle was over and roamed a number of imperial holdouts, saving clones from enslavement under warlords and became known as Cogg The Saviour. When the Caridan Authority was formed, Cogg was the first to offer his support to Bacara, a clone Cogg respected greatly.
+TEXT_TOOLTIP_COL'LAXI,Captain Col'laxi served as a Separatist Captain in the Confederate Armada under Supreme Admiral Tr3nch. He was given command of the Bulwark-II "Corporate Fury" and served as lead of the Techno Union Assault Fleet.
+TEXT_TOOLTIP_COMMAND_226,AAT
+TEXT_TOOLTIP_COMMAND_AALO_KARABOS,Karabos Destroyer, Crystal Skull
+TEXT_TOOLTIP_COMMAND_ABRIDON,Allegiance Battlecruiser, Enforcer of Abridon
+TEXT_TOOLTIP_COMMAND_ADMIRALS_REVENGE,Bulwark-III Battlecruiser, The Admiral's Revenge
+TEXT_TOOLTIP_COMMAND_ARCHANGEL,Victory-II Star Destroyer, Arch-Angel
+TEXT_TOOLTIP_COMMAND_BASSIM_DEVASTATOR,Devastator-Class Battleship,The Devastator
+TEXT_TOOLTIP_COMMAND_BASSIM_I,Imperial-I Star Destroyer, Independence
+TEXT_TOOLTIP_COMMAND_BRILLIANCE,Munificent Frigate, Brilliance
+TEXT_TOOLTIP_COMMAND_CAIN,Tagge Battlecruiser, The Counts of Serenno
+TEXT_TOOLTIP_COMMAND_CLOVIS,Allegiance Battlecruiser, Defender of the Nebula
+TEXT_TOOLTIP_COMMAND_COGG,Venator Star Destroyer, The Saviour
+TEXT_TOOLTIP_COMMAND_COMMERCE,Recusant Light Destroyer, Price of Commerce
+TEXT_TOOLTIP_COMMAND_CORPORATE,Bulwark-II Battlecruiser, Corporate Fury
+TEXT_TOOLTIP_COMMAND_CRALL,Canderous Assault Tank, Gold One
+TEXT_TOOLTIP_COMMAND_DALIA,Canderous Assault Tank, Gold Three
+TEXT_TOOLTIP_COMMAND_DARTH_ORDER,Imperial-II Star Destroyer, The Order of Revenge
+TEXT_TOOLTIP_COMMAND_END,The End
+TEXT_TOOLTIP_COMMAND_FORX,Syndic Destroyer, Forx' Revenge
+TEXT_TOOLTIP_COMMAND_GHOST,Modified Imperial-I Star Destroyer, Ghost of the Empire
+TEXT_TOOLTIP_COMMAND_GRAED,Victory-II Star Destroyer, Ezio
+TEXT_TOOLTIP_COMMAND_GUILDHALL,Recusant Light Destroyer, Guildhall
+TEXT_TOOLTIP_COMMAND_HYDRA,Imperial-II Star Destroyer, Hydra
+TEXT_TOOLTIP_COMMAND_IMMORTUS,Bulwark-II Battlecruiser, The Immortus
+TEXT_TOOLTIP_COMMAND_ISENGARD,Lucrehulk Carrier, Isengard's Tower
+TEXT_TOOLTIP_COMMAND_ISENGARD_BODY,Lucrehulk Carrier, The Isengard Ring
+TEXT_TOOLTIP_COMMAND_ISENGARD_CORE,Lucrehulk Core Destroyer, Isengard's Heart
+TEXT_TOOLTIP_COMMAND_JO3N,Experimental Victory-III Star Destroyer,The Experimental
+TEXT_TOOLTIP_COMMAND_JOENMEEN,Bellator Star Dreadnaught, For Mandalore
+TEXT_TOOLTIP_COMMAND_JOENMENN,Acclamator-II, Test Subject
+TEXT_TOOLTIP_COMMAND_K94,Munificent Frigate, Awakened Legacy
+TEXT_TOOLTIP_COMMAND_KIT,Beskar Strike Cruiser, Kacie
+TEXT_TOOLTIP_COMMAND_KOR_AN,Secutor Star Destroyer, Priest of the Sith
+TEXT_TOOLTIP_COMMAND_KYR,Modified Imperial-III Star Destroyer, Kyr'amur
+TEXT_TOOLTIP_COMMAND_KYRII,Modified Imperial-III Star Destroyer, Kyr'amur II
+TEXT_TOOLTIP_COMMAND_KYRIII,Modified Imperial-III Star Destroyer, Kyr'amur III
+TEXT_TOOLTIP_COMMAND_LARISSA,Imperial-I Star Destroyer, Princess of the Royal Core
+TEXT_TOOLTIP_COMMAND_LAWMAN,Canderous Assault Tank, Gold Two
+TEXT_TOOLTIP_COMMAND_LAZARUS,Stolen Republic Star Destroyer, Lazarus Pit
+TEXT_TOOLTIP_COMMAND_LIAM,Aratech Battle Platform
+TEXT_TOOLTIP_COMMAND_LIONSMANE,CCVSD-II, Lionsmane
+TEXT_TOOLTIP_COMMAND_LORONAR,Torpedo Sphere, Loronar Special
+TEXT_TOOLTIP_COMMAND_LOVE,Tector Star Destroyer, Fated Lover
+TEXT_TOOLTIP_COMMAND_MANAGER,Heavy Minstrel Yacht, Club Rebo
+TEXT_TOOLTIP_COMMAND_MAX_REBO,Sail Barge, The Party Cruise
+TEXT_TOOLTIP_COMMAND_MINER,Imperial-II Star Destroyer, Tibana Miner
+TEXT_TOOLTIP_COMMAND_MOLA,Bou'Halec Star Dreadnaught, Proto
+TEXT_TOOLTIP_COMMAND_MOLA_KARABOS,Karabos Destroyer, The Exile
+TEXT_TOOLTIP_COMMAND_MONRA,Luxury Sail Barge
+TEXT_TOOLTIP_COMMAND_MUZU,Venator Star Destroyer, Hammerfist
+TEXT_TOOLTIP_COMMAND_ORDINII,The Oribevik
+TEXT_TOOLTIP_COMMAND_PIONEER,Keldabe, Pioneer
+TEXT_TOOLTIP_COMMAND_RASPUTIN,Tagge Battlecruiser, The Royal Core
+TEXT_TOOLTIP_COMMAND_RAZ,Canderous Assault Tank, Joenmen's Fist
+TEXT_TOOLTIP_COMMAND_RESTRICTOR,Immobilizer-418 Cruiser, Restrictor
+TEXT_TOOLTIP_COMMAND_ROTHAX,Victory-II Star Destroyer,Marine Escort
+TEXT_TOOLTIP_COMMAND_ROTHAX_CARIDA,Secutor Star Destroyer, Pride of Carida
+TEXT_TOOLTIP_COMMAND_SERAXIS,Executor Star Dreadnaught,The Conqueror
+TEXT_TOOLTIP_COMMAND_SHIV,Imperial-II Star Destroyer, The Valorant
+TEXT_TOOLTIP_COMMAND_SPICECHAIN,Procursator Star Destroyer, Spicechain
+TEXT_TOOLTIP_COMMAND_SUHYLLE,MC90, Royal Guard
+TEXT_TOOLTIP_COMMAND_SUHYLLE_LIBERTY,Viscount Star Defender, Liberty
+TEXT_TOOLTIP_COMMAND_TECHNO,Bulwark-III Battlecruiser, The Techno Crown
+TEXT_TOOLTIP_COMMAND_TECHT_FOX,Lucrehulk Carrier, The Fox
+TEXT_TOOLTIP_COMMAND_THRONEWORLD,Home One Type Cruiser, Throneworld
+TEXT_TOOLTIP_COMMAND_THUNDER,Imperial-II Star Destroyer, The Researcher
+TEXT_TOOLTIP_COMMAND_ULRIC_GRANT,Imperial-II Star Destroyer, Enforcer III
+TEXT_TOOLTIP_COMMAND_VAXIOUS_KARABOS,Karabos Destroyer, Sun Veil
+TEXT_TOOLTIP_COMMAND_VULPE,Vengeance Star Dreadnaught, Empire's Spear
+TEXT_TOOLTIP_COMMAND_WARMANDO,Firespray-31 Patrol Craft, Helldiver
+TEXT_TOOLTIP_COMMAND_XELAQ,Aratech Battle Platform, Throne of the Black Sun
+TEXT_TOOLTIP_COMMAND_YEX,AT-AT Walker, Court of The Royal Core
+TEXT_TOOLTIP_COMMAND_ZOE,Secutor Star Destroyer, The Observer
+TEXT_TOOLTIP_CORRCK,An Imperial Admiral that served under Zsinj. After the Warlord's death Admiral Corrck took refuge on Dathomir, where he came under the service of Darth Narlia. Admiral Corrck strongly believes the Sith can restore the Empire to its former glory and vows to stand by Darth Narlia as her biggest supporter.
+TEXT_TOOLTIP_CORVAX,Corvax Lee was second only to San Hill. He knew all the ins and outs of the Banking Clan and their systems, how it operated, how it worked, how to crash the market if he so wanted to. This made Corvax Lee a very dangerous man when San Hill was killed on Mustafar and Lee took over the Banks. Many attempts were made after the Emperor died by various Warlord groups to win him over. Pentastar sent their finest ships, Maldrood sent rare artworks, Zsinj sent exotic slaves, yet none of them succeeded. But when Corvax got the call-to-arms from Noo Vaas and Tr3nch, he immediately opened the gates of Muunilinst to them and the Confederate Armada.
+TEXT_TOOLTIP_CRALL,A commander from Clan Ku'un, Crall served under General Raz during Joenmen's first campaign against the Empire. When Gold Division was formed, Crall Ku'un was the first to be chosen by Raz and was given the callsign Gold One.
+TEXT_TOOLTIP_CRIM,Crim is a Rodian Representative from the Loronar Corporation. He represented Loronar at the Meeting of the Big Five, a meeting of the largest shipyard corporations to discuss the current state of the galaxy after Palpatine's death. Alongside Loronar, this meeting was attended by House Tagge, KDY, Fondor Shipyards, and MandalMotors. Crim was displeased with the arrangements the other corporations were making and stormed out of the meeting and reported back to his superiors who reached out to re-negotiate with the other corporate families. Crim was banned from going to any more big meetings on behalf of Loronar.
+TEXT_TOOLTIP_CRIMSON_II,A variant of the VSD-III Star Destroyer that was modified by Jo-3n to be red in colour. The superlaser was modified to fire red lasers as opposed to the usual purple that is seen by other Mandalorian Super Ships. The idea behind the CVSD-III is fear factor, with Jo-3n planning to use the ship to scare the enemies of Mandalore and force a surrender rather than obliterating enemies, but if fear didn't work, the superlaser certainly did.
+TEXT_TOOLTIP_CROW,The Nightsister Crow was one of the few survivors of the Purge carried out by General Grievous in the Clone Wars. She took refuge with her sisters in a cave that held the tomb of an ancient Sith Lord. The essence of the Sith latched itself onto Crow and she took command of her new power and led her Clan out of the caves and back into the light of Dathomir. When Darth Narlia appeared on Dathomir to start her Empire, Crow and her clan were quick to support and back the new Lady of the Sith.
+TEXT_TOOLTIP_DALIA,Dalia was a distant cousin to Duchess Satine Kryze and part of Death Watch for a short while. As a lieutenant in the Death Watch and Maul era military, she was given command of a Canderous Assault Tank and a small group of Mandalorian soldiers. Dalia fought against Republic soldiers in the Siege of Mandalore but was captured and was held in an Imperial prison on Ryloth for years until General Raz broke her out and recruited her to Gold Division, giving her the callsign Gold Three.
+TEXT_TOOLTIP_DANNI,Not much is known about Narlia, other than she was a part of the Inquisitorious for a few years before disappearing on a mission to the Outer Rim to hunt Jedi Master Quinlan Vos. In 10ABY she re-appeared on Dathomir with her throne ship "Nemesis," a small army of Nightsisters, ex-imperials, and New Republic defectors, calling herself the new Dark Lady of the Sith with the Title of Darth Narlia. Now she is ready to take on the galaxy and secure her place on the Throne of the Empire.
+TEXT_TOOLTIP_DANYL,Danyl was a purge trooper who served directly under the 15th Brother. After multiple successful missions Danyl was promoted to Major and came under the command of Raddock up until the collapse of the Empire. Danyl was still loyal to the Empire at the time of the collapse but after seeing Raddock and Fixx defect to start The Directorate he decided it was safer to be with allies rather than with strangers and joined up with the Grand Director and High Inquisitor as Head Agent Danyl.
+TEXT_TOOLTIP_DARTH_JADE,Jade is one of the few apprentice's that was taken on by Darth Oblivion during his time ruling the Nemesis Imperium and the Oblivion Empire. Jade kept her original name, adding Darth to the start of it and becoming Darth Jade, which Oblivion respected. Jade was a transgender force user who was born and raised in the aftermath of Order 66 and trained by some Jedi that were in hiding on Yavin 4. She realised who she was but the Empire landed on Yavin 4 before she could come out and the Jedi that had raised her had been killed. For a few years, Jade roamed around before being found by Darth Narlia and serving as an Inquisitor, before eventually being taken on by Darth Oblivion as an apprentice with the death of Darth Order and Darth Ravager.
+TEXT_TOOLTIP_DARTH_ORDER,Darth Order is a highly analytical and tactical Naval Admiral in the Nemesis Imperium. After the death of Darth Ravager, Darth Oblivion discovered a darkness in Order, then known as Naxus Clint, and offered to train them to harness their power. Darth Order decided to keep their Star Destroyer, The Order of Revenge, operational as their flagship during their training. This decision would lead to Darth Order's death, as an engagement with the Imperial Remnant led to Darth Order's ship becoming heavily damaged and boarded, which then caused Order to be captured and executed by Imperial Stormtroopers.
+TEXT_TOOLTIP_DARTH_RAVAGER,After the death of Darth Narlia, Lord Oblivion needed a new apprentice. This led to him taking on Darth Ravager as his apprentice. Ravager was a ruthless serial killer, psychopath, and used the force with ruthless efficiency. Before becoming an apprentice to the Sith, Ravager led a criminal gang on Axxila, where he was arrested by the Empire after Zsinj's fall, and where he was about to be executed before Oblivion saved him. Even though Darth Ravager quickly became Oblivion's best apprentice, Ravager did not last long as he met his end in Battle against New Republic forces in 15ABY.
+TEXT_TOOLTIP_DEC,Dec is a veteran of the Clone Wars, a Commander of the 187th Legion under Mace Windu. Dec executed Jedi Master Paala Vish on Chardaan but was injured by her padawan. Due to his injury he was put on temporary leave and watched helplessly as his brothers were taken away and eventually made obsolete in the eyes of the Empire. Moff Vulpe put Dec under his employ to help discover an assassination plot, and promoted Dec to his personal bodyguard when he was made Grand Moff. When Vulpe went warlord, Dec stayed with the man he owed his career to.
+TEXT_TOOLTIP_DEC_HEALTH,Health: 160
+TEXT_TOOLTIP_DEC_MOVE,Speed: 1.1m/s
+TEXT_TOOLTIP_DEL,General Del was seen as a promising front line commander by his superiors in the early days of the academy, with many clone wars veterans taking a liking to him. Early in his career Lord Vader assigned General Del to the Imperial Occult Division and was ordered to escort Director Thunder on his exhibition to the Unknown Regions to investigate claims of Ratakan artefacts. Rumour has it Lord Vader despised General Del and had hoped he would not survive the mission, however Del managed to outlive Lord Vader by many years.
+TEXT_TOOLTIP_DESMOND,Desmond Solute was Warden of the Kessel spice mines, and under the employ of the Galactic Empire became rich very fast. With his credits he bought his very own Procursator Star Destroyer which he ran his operations from. He was highly disliked by many local moffs for his stance on slaves, and would actively engage in black market deals to procure rare and "exotic" slaves. He was forced off of Kessel when Grand Moff Hissa set up base and has gone out into the galaxy to find anyone that will help him take back his land.
+TEXT_TOOLTIP_DEVASTATOR_BATTLESHIP,The Devastator-Class Battleship was designed and built based on the already existing Torpedo Sphere, by a group of Sienar Fleet System Engineers that were loyal to Grand Admiral Bassim. The concept was a smaller version of the Death Star Battlestation that could operate as a frontline warship. The first complete Devastator-Class Battleship was given to Grand Admiral Bassim to become his new flagship.
+TEXT_TOOLTIP_DOMA,Doma, son of Mola, joined the Reborn Ascendancy not long after it was formed. The young Hutt had been forced out of his palace after the Mola escaped, and the Hutt council tortured Doma for his father's location. Eventually Doma managed to escape, and fled to the Unknown Regions to meet with Mola. When he arrived, Doma set up as the Ascendency's treasurer, managing all the funds coming in and out for Mola's Great Plan. He would eventually go missing after the death of his father in 6ABY.
+TEXT_TOOLTIP_DURANTZ,Durantz served as Royal Guard for many years under Palpatine and was loyal to the Emperor. He was on the Death Star II when Palpatine arrived but was sent away by the Emperor on an escort mission to take Sate Pestage and Ars Dangor back to Coruscant. While making the return journey he was informed of the destruction of the space station and the death of Emperor Palpatine. Durantz immediately fled with any surviving Royal Guards he could find, seeking refuge with any group that would take him and serving as their personal bodyguards.
+TEXT_TOOLTIP_ED3Q7,ED-3Q7 was a Persuader Enforcement Droid serving in the Corporate Alliance military. The Tank droid reached the rank of Captain after the Battle of Kashyyyk and was one of the units that was recalled in the Corporate Alliance's retreat from the Separatist Remnant.
+TEXT_TOOLTIP_ELI,Eli Clix was brought before Darth Vader by Inquisitor Voidshade, where Vader agreed to train them as an Inquisitor. Eli's training was put on Voidshade and after a year of training they started doing missions together. When the Empire fell, Eli assisted Hypno in hunting for Luke Skywalker. After the rumoured death of Cronal, Eli stole The Singularity, renaming it Ghost of the Empire, and joined up with Darth Narlia alongside Voidshade.
+TEXT_TOOLTIP_ELLIE,A Cathar Bounty Hunter from the Outer Rim. Ellie lived on Tatooine as a slave to Jabba the Hutt for many years, suffering much abuse and harsh conditions. Ellie was lucky not to have been on the Sail Barge when it exploded in 4ABY and managed to steal a number of weapons and flee to Mos Espa, where she met a bounty hunter called Max Raddock. Raddock taught her much, but eventually Ellie tried to betray him for some extra credits on a job. Eventually Ellie would gather a crew large enough to pilot an AT-TE walker, and it soon became a symbol of her group.
+TEXT_TOOLTIP_ESCORT_BACARA, 4x Galactic Marine Platoons
+TEXT_TOOLTIP_ESCORT_DEC1,2X Heavy Stormtrooper Squad
+TEXT_TOOLTIP_ESCORT_DEC2,2X CompForce Trooper Squad
+TEXT_TOOLTIP_ESCORT_DURANTZ,2x Royal Guard Stormtrooper squads
+TEXT_TOOLTIP_ESCORT_ED3Q7,3X Persuader Droids
+TEXT_TOOLTIP_ESCORT_JOENMEN,2x Mandalorian Platoons
+TEXT_TOOLTIP_ESCORT_LOCK,1x Imperial Army Trooper Company
+TEXT_TOOLTIP_ESCORT_TAMBOR,4X AATs
+TEXT_TOOLTIP_ESCORT_TARR,2x Nimbus Commando Squad
+TEXT_TOOLTIP_ETH_FIN,Eth Fin found Max Rebo wandering the Sand Dunes of Tatooine after being sent to investigate rumours of Jabba The Hutt's death. At the time, Eth Fin was a member of Crimson Dawn, but after finding Max Rebo and taking him to safety he saw Rebo as his way out of the criminal life and became the famous musicians manager. He would arrange work, gigs, and trips for Max for years, helping him get back on his feet. All the while doing his best to avoid bounty hunters sent by Crimson Dawn to "pay him back" for leaving.
+TEXT_TOOLTIP_FATHER,Father Terminus is the leader of the Cult of Gyro, formed out of the Imperial Occult Division. Originally, Terminus was a scribe and archeologist in Director Thunder's exhibition, but after exposure to an ancient Rakatan artefact Terminus changed into the man he is today. Terminus preaches the End of Everything and prepares his followers for The Great Summoning, a ritual that Terminus believes will return his new Lord to the Galaxy and bring his people to the Promised Lands.
+TEXT_TOOLTIP_FATHER_SPECIAL,When in Orbit : Can be upgraded to "House of Gyro" [ A6 Juggernaut ]
+TEXT_TOOLTIP_FORTUNE,A zabrak archeologist who was adopted from Dathomir at a young age, Fortune served under many different professors and researchers. He has been on exhibitions with the likes of Belloq, Lazarus, and more. He was approached by Director Thunder to join the exhibition to the Unknown Regions for his knowledge on ancient dialect and witchcraft, and he happily accepted. Fortune was one of the first to join Father Terminus when the Cult of Gyro formed.
+TEXT_TOOLTIP_FORX,Admiral Loxaf'orxl'vans was a Chiss Admiral in the Ascendancy before a tragic accident leading to the loss of his arm. After Thrawn returned to take command of the Empire of the Hand, Admiral Forx protested against the Ascendancy allying with the Empire of the Hand and was threatened with demotion if he didn't let it go. After seeing the rise of Mola's break-away group of exiles on Pesfavri, Forx decided to defect from the Chiss Ascendancy and join up with Mola and Liam as an Admiral for their new Ascendancy.
+TEXT_TOOLTIP_GAZ_TAMBOR,Son of Wat Tambor, Gaz Tambor was next in line to take over the Techno Union. But when the Empire took command Gaz was forced into hiding and handed control of the Techno Union over to Noo Vaas. After Noo Vaas joined with Tr3nch, Gaz Tambor returned to claim what was his, only to receive the Call-to-Arms a few years later. A call Gaz happily answered.
+TEXT_TOOLTIP_GHOST_DIVISION,Gold Division was started by General Raz under the orders of Joenmen. It is led by General Raz and has 3 of the best Mandalorian Tank Commanders. Gold Division was formed for full frontal assaults and for battles where tanks needed to be deployed quickly and effectively with efficient commanders. The three Mandalorian commanders serve as an extension of Raz's will in battle and relay his direct orders, answering only to General Raz and the Mand'alor.
+TEXT_TOOLTIP_GORLAMMA,A more diplomatic crime lord from Nal Hutta, Gorlamma the Hutt tackled a lot of the Hutt Cartels' deals, negotiations and weapon trades. One of his biggest missions was a diplomatic mission to Mandalore to sign the Mando-Hutt Treaty, creating a trade and military alliance between Joenmen and the Hutt Cartel. This led to Gorlamma setting up a permanent office on Mandalore and eventually growing some respect for the Mand'alor and his experimental weapons.
+TEXT_TOOLTIP_GRAED,Graed used to be a captain in the Imperial Navy under Darth Vader until he was transferred to Denon. He was handed to Grand Moff Vulpe as a gift for his assistance in stopping an assassination plot. Graed was immediately promoted by the Grand Moff to Admiral and given command of the Victory-II Star Destroyer "Ezio". When Vulpe went Warlord Graed decided to stay with Vulpe, seeing Pestage as weak and unworthy of the Imperial Throne.
+TEXT_TOOLTIP_GRANDE,Sha Grande was a padawan at the time of Order 66 based on Chardaan. She only survived because of the bounty hunter Asajj Ventress, who took Grande as her apprentice. Grande was taught how to use the force to get whatever she wanted and that her only restriction was herself. Eventually a run in with the Inquisitors led to Grande and Ventress splitting and parting ways. Grande was later picked up by Grand Moff Vulpe, who agreed to hide her from the Inquisitors if she promised to become his private enforcer.
+TEXT_TOOLTIP_GRANDE_HEALTH,Health:230
+TEXT_TOOLTIP_GRANDE_MOVE,Speed: 1.45m/s
+TEXT_TOOLTIP_GRANDE_WEAP1,1x Red Lightsaber
+TEXT_TOOLTIP_GYRO,King of Gods, Lord of Reality, Bringer of The End, Gyro is a being that has been told in many legends across the galaxy as a rumour and a living embodiment of the Dark Side that should never be released. He feasts upon worlds, knows no loyalty, and kills without mercy. Thousands of years ago Gyro was defeated and trapped by the Rakatan Empire in an ancient artefact that was found by Father Terminus and became known as the G-01. Gyro influenced Terminus into creating the cult and releasing him. Now he has returned to the galaxy for revenge.
+TEXT_TOOLTIP_HA_AAT,The HA-AAT is a variant of the Armoured Assault Tank with heavier armour plating. It is still operated by droids loyal to Joenmen and serves as a good front line support tank for the Mandalorian forces. The heavy armour almost triples the amount of hits the HA-AAT can take, without effecting its movement speed or firepower.
+TEXT_TOOLTIP_HA_AAT_COMPANY,3x HA-AAT
+TEXT_TOOLTIP_HA_AAT_HEALTH,Health: 600 (Medium Vehicle)
+TEXT_TOOLTIP_HYPNO,Zok Voidshade, aka Hypno, was a serving inquisitor in the Empire from the very start. He was loyal to Darth Vader and had high hopes of achieving rank of Grand Inquisitor someday, but when the Empire collapsed he fled with the Inquisitor Eli Clix and a group of Inquisitor Trainees to hunt Jedi Master Luke Skywalker. With very little luck and multiple defeats, Zok and Eli joined up with Darth Narlia and served as her Acolytes after her Imperium was formed on Dathomir.
+TEXT_TOOLTIP_ISDIII_WEAP1,1x Axial Superlaser: 1 / 60.0s / 40.0km
+TEXT_TOOLTIP_ISENGARD,Isengard is an unknown force user that used to work for the Corporate Sector. One day he realised he could not longer just sit around taking orders for corporate leaders and went off on his own, stealing a Lucrehulk carrier and a few thousand battle droids to command it. Isengard would hop around various warlords such as the Sovereign Order, The Confederate Armada, and Joenmen's Mandalorians, before eventually settling with the Oblivion Empire when it formed.
+TEXT_TOOLTIP_ISENGARD_BODY,The Ring of the Isengard, fully detached from the Isengard's Heart, where Lord Isengard resides and commands the Ring remotely. The Ring is fully remote controlled by a large crew of battle droids that are connected to Isengard via a brain link.
+TEXT_TOOLTIP_JAD,A Count of Serenno who took over most operations on the planet after the death of Count Dooku. He was forced into Imperial service just to keep his position as Count and served as a joint Moff and Count for years. After Palpatine's death, Jad was forced to flee to Mon Calamari after Zsinj staked his claim to the entire sector to avoid another occupation.
+TEXT_TOOLTIP_JANGLE,Rumoured to be thousands of years old and one of the most powerful force users known to the Galaxy, Dame Jangle was exiled by the Jedi Order after the loss of his sanity. The constant wars and seeing his fellow Jedi fall in battle sent Dame into a spiral, he no longer knows who he is or his purpose but years in exile on Dathomir have corrupted his mind and twisted him into a deranged old man. He now seeks out his nephew, unaware that he passed many years ago, and lends his service to any that agree to help him find the little family he has left.
+TEXT_TOOLTIP_JASON,General Jason Keider served in the Imperial Army from the age of 18 and always looked up to General Veers. Eventually Jason would work his way up to a General in the army and be assigned a company of Walkers. An incident on Ryloth would lead to Jason being placed under the command of Moff Xoseph, who revealed his secret mission to Jason. After the death of Palpatine, Jason saw no better option but to side with Moff Xoseph and support his claim to the throne. This did not last long, as after Xoseph was assassinated Jason went off on his own, joining up with any Warlord he saw with even a slightly more solid claim to the throne.
+TEXT_TOOLTIP_JO3N,Jo-3n was a half-failed clone of Joenmen made on Mandalore as part of the testing for Operation Rebirth. Jo-3n's creation was interrupted by a power failure, leading to him needing many cybernetic enhancements to function. Believing he was more droid than man, the clone chose to name themself Jo-3n. Their cybernetics granted them enhanced brain functions which led to the clone developing and restarting the scrapped Victory-III Program.
+TEXT_TOOLTIP_JOENMEEN,Joenmeen was a clone of Joenmen made on Mandalore as part of the testing for Operation Rebirth. He was given command of a Bellator Star Dreadnaught that Joenmen's forces had liberated on a raid on Zsinj's old territory. With the Bellator under his command, Joenmeen established himself as the Fist of the Mand'alor and led multiple campaigns against the Empire and New Republic in Joenmen's name.
+TEXT_TOOLTIP_JOENMEN,Joenmen was an Imperial scientist from Mandalore. He invented and tested a number of highly powerful weaponry and developed the ISD-III Kyr'amur (Death Hammer), the only ISD-III in existence. Before he could develop anymore ISD-III the Empire collapsed and Joenmen was forced to go warlord after the rapid expansion of the Warlord Zsinj. He took Kyr'amur as his capital ship and after an exhibition to retrieve the Darksaber, was made Mand'alor and took command of the Mandalorian Military in 9ABY.
+TEXT_TOOLTIP_JOENMEN_ADMIN,Joen'men was a clone of Joenmen made on Mandalore as part of the testing for Operation Rebirth. This clone was more passive than others that were made which led to him being given a role in Government. Joen'men was given the role of Sector Al'verde (Sector Commander/Grand Moff) in the Mandalorian hierarchy, and would command entire regions of the Galaxy as a regent for Joenmen.
+TEXT_TOOLTIP_JOENMEN_MANDALORIAN_SOLDIER,Basic Mandalorian soldiers loyal to Mand'alor Joenmen and his cause, no matter what.
+TEXT_TOOLTIP_JOENMEN_REBORN,The Final Stage of Operation Rebirth. Joenmen Reborn is the perfect clone of Joenmen, built to replace Joenmen as Mandalore in case of his death. To prevent the clone from taking over, its brain and body were separated into Joenmen Reborn and Joenmen 2.0. With the conclusion of Operation Rebirth both parts are to merge and Joenmen Reborn to be made Mand'alor and rule the Mandalorian Empire for years to come.
+TEXT_TOOLTIP_JOENMEN_SPECIAL,When in Orbit: allows construction of Imperial-III Star Destoryers 
+TEXT_TOOLTIP_JOENMEN2,Not quite Joenmen, and not quite a full clone either. Joenmen 2.0 is the cloned brain of Joenmen, with all of Joenmen's tactical genius implanted into it, then put into a more built-up and armoured version of the Scraps droid. Scraps/Joenmen 2.0 was built up with Crimson Red armour in an attempt to install fear into the enemy on the ground, moving away from Joenmen's purple and yellow armour. Even though Joenmen 2.0 may be Joenmen's return, it is not the finished product and Operation Rebirth still has a long way to go. Using a series of technology, Joenmen 2.0 can simulate abilities mimicking force sensitivity.
+TEXT_TOOLTIP_JOENMEN2_SPECIAL,When in Orbit: Unlocks Operation Rebirth Part 2 research
+TEXT_TOOLTIP_JOENMENN,A successful clone of the Mand'alor Joenmen. With war evolving and engagements becoming unpredictable, Joenmen decided to delve into restricted Imperial Project files and uncovered the reports for Project Necromancer. Using his resources and power, Joenmen was able to install a cloning facility aboard the Kyr'amur to begin testing his own Project Necromancer. Joenmenn was one of the first successful clones created by Joenmen and serves aboard the Acclamator-II "Test Subject."
+TEXT_TOOLTIP_JOENNMEN,An almost perfect clone of Mand'alor Joenmen. This clone was kept in carbonite freeze in a secret section underneath Joenmen's Palace on Mandalore with the Modified ISD-III "Kyr'amur II" with strict orders to only be released upon the death of Mand'alor Joenmen. This plan was in place to keep Joenmen's rule and legacy going, with Joennmen having an inhibitor chip that would send direct orders to the clone to prepare Operation Rebirth.
+TEXT_TOOLTIP_JOENNMEN_SPECIAL,When in Orbit: Unlocks Operation Rebirth research
+TEXT_TOOLTIP_K94,TX-K94 served as a Separatist Naval Commander during the Clone Wars. They were reactivated alongside the Tr3nch AI to serve under Moff Xoseph. After Xoseph was killed, TX-K94 became a Navy Commander in the Tr3nch Armada.
+TEXT_TOOLTIP_KALANI,General Kalani served in the Separatist army, running many operations against the Republic. One of his most notable roles was during the Onderan rebellion, where he faced General Anakin Skywalker and a young Saw Gerrera. After Onderan, Kalani was withdrawn and sent across the galaxy on a number of assaults, eventually commanding a Providence Carrier in the Battle of Coruscant. On a mission on Agamar his ship was shot down and crashed and Kalani and Captain Rex joined forces to fight the Empire. For years Kalani was missing, up until he received word Admiral Trench had returned and hastily starting reactivating warehouses full of battle droids to join the Confederate Armada.
+TEXT_TOOLTIP_KATIE,Katie, Daughter of Joenmen, was elected Prime Minister of Mandalore after Aither Fett's term finished. She was born and raised on Mandalore and was one of the few guests at Joenmen's secret funeral. She was shocked at the return of her deceased father, and even more shocked at his many forms. Katie was not informed of her fathers Operation Rebirth and spent her entire term as Prime Minister doubting her cloned father and distancing herself from him, preferring to spend time with her partner Chloe Ordo or running political campaigns and operations on Mandalore.
+TEXT_TOOLTIP_KIT,A female Mandalorian Admiral who serves under Joenmen. Kit was an admiral in Clan Ku'un and was put on the Beskar Weaponization Program alongside General Loxaf Ku'un. While Loxaf developed the Beskar Plated AT-AT walker, Kit developed the Beskar Plated Strike Cruiser. After a lot of backlash from the Mandalorian population the BSC was never mass produced and only one ever made it out of the factory. Admiral Ku'un took it as her flagship and used it to support Joenmen in his crusades.
+TEXT_TOOLTIP_KOR_AN,A High Priest and Prophet of the Dark Side, Kor An was brought into service within the Nemesis Imperium by Darth Narlia in 11ABY. He spent many years travelling the galaxy and delivering prophecies to force users, but this eventually landed him with a lightsaber to the throat at the hands of Jerec. Kor An managed to escape, and in the process stole a Secutor Star Destroyer. He turned the Secutor into a mobile church of the Dark Side, and eventually found his way into the service of Darth Narlia, and later Darth Oblivion.
+TEXT_TOOLTIP_LARISSA,High Lady Larissa of The Royal Core, daughter of Lord General Yex, was a well respected member of the Imperial Court due to her father. Due to this, she was one of the top names in Pestage's purge of the courts when he became Emperor. Larissa was forced to marry family-friend Grand Moff Rasputin in order for her family to escape the purges, and would regret it deeply. She would eventually kill her husband in 18ABY and flee from her own family into the Hapan Sector, seeking asylum.
+TEXT_TOOLTIP_LAWMAN,Quorix Ordo was a sheriff from Clan Ordo before signing up to the Imperial Military Commandoes. He was given the nickname Lawman and served as part of a tank crew up until the Empire fell. Lawman made the switch to a Canderous Assault Tank and eventually joined up in Joenmen's Military and served under General Raz. Ordo would be recommended to Raz for Gold Division and would be granted the callsign Gold Two upon his recruitment.
+TEXT_TOOLTIP_LAZARUS,Lazarus was a scientist with a lot of experience in the occult and mythology of the galaxy. The rodian had always believed in the tales of ancient Gods and entities and when given the opportunity to join Director Thunder on his exhibition, Lazarus signed up instantly. After Father Terminus' exposure to Artefact: G-01 and started preaching about Lord Gyro, Lazarus became one of his biggest supporters and helped turn other members of the IOD to the cult.
+TEXT_TOOLTIP_LAZARUS_SPECIAL,Lazarus Pit: When defeated Lazarus will respawn as a ground hero
+TEXT_TOOLTIP_LEE_SPECIAL,When in Orbit: allows construction of Hailfire Droid companies, Munificent Class Frigates
+TEXT_TOOLTIP_LIAM,Liam Dexford II was a loyal Imperial Moff until the death of his father. After Liam Dexford I was killed by a terrorist attack on Naboo, Liam Dexford II inherited his assets, company, and territory under the Empire. He was quickly promoted to Grand Moff of the sector but power very quickly got to his head and in 2BBY attempted to start a rebellion of his own but was stopped only 2 days after declaring independence. Choosing to flee and live rather than stay and die, Liam found himself fleeing into the Unknown Regions and being taken in by the Chiss Ascendancy and stationed on Pesfavri. 
+TEXT_TOOLTIP_LIONX,Lionx Fixx, also known to the Empire as the 15th Brother, was an Inquisitor serving under Darth Vader. Multiple missions brought him to work alongside Zoe Raddock and after time the two grew to be friends. After Palpatine's death, Fixx saved Zoe from a purge order within the ISB and helped her set up The Directorate. Now, Fixx serves as High Inquisitor of the Directorate and will go after any target sanctioned by Grand Director Raddock.
+TEXT_TOOLTIP_LIX,Governor Lix was put in charge of a city on Umbara in 1ABY after the previous Governor died in mysterious ways. She ruled fairly and used the Empire to crush any sign of Rebellion. In 12ABY she hosted Vario Otiss and the Sovereign Order, believing Otiss was the true Palpatine. In return, Otiss helped her taken control of the entire planet of Umbara and left it in her capable hands.
+TEXT_TOOLTIP_LOCK,Captain Lock served in the Imperial Army in a few major battles, mostly under General Stock. Lock was present at the Battle of Endor and managed to evacuate from the surface and escape aboard a small Victory-II Star Destroyer. Lock set up on Aargua for a few years as a local sheriff and Bank Security before General Stock reached out to him with an offer to help retake Coruscant. Lock agreed and resumed position of Captain under General Stock and helped lead the charge.
+TEXT_TOOLTIP_LORD_CLOVIS,Lord Clovis served as an Admiral in the Imperial Navy until 2ABY, where he was assigned as an escort for Director Thunder's exhibition. Clovis is a firm non-believer in the occult and supernatural, thinking Father Terminus is mad. He only stays with the Imperial Occult Division to conduct his own research on local wildlife and their medicinal properties, due to his history as a doctor on his homeworld of Naboo.
+TEXT_TOOLTIP_LORRUN,Grand Moff Josh Lorrun was put in charge of the Bespin Sector after its annexation at the hands of Darth Vader. Slowly over time he lost more and more ground to the rebels, and multiple assassination attempts led to him fleeing the sector and going into hiding. When Supreme Leader Otiss and Grand Admiral Bassim reclaimed Bespin, Lorrun came out of hiding to assist the duo, revealing he was hiding as a Crime Boss on Saijo and giving them access to his network and resources.
+TEXT_TOOLTIP_LOXAF,General Ku'un was a General in the Mandalorian military under Dutchess Satine and later Mand'alor Maul. Loxaf led Clan Ku'un into a warlord era and they took up camp on Korda Six. From there they would attack and raid Imperial supply lines for the New Republic. At some point in 12ABY Joennmen approached Loxaf Ku'un and he agreed to join the new Mandalorian Empire.
+TEXT_TOOLTIP_MANDALORIAN_ATAT,An AT-AT walker used by Joenmen's Mandalorian military. Instead of deploying imperial troopers, it deploys Mandalorian soldiers.
+TEXT_TOOLTIP_MANDALORIAN_HART,A member of the Firehawke family, the HART is a heavily armoured repulsortank developed by Joenmen's engineers to serve as infantry support and an anti-tank vehicle.
+TEXT_TOOLTIP_MANDALORIAN_HART_COMPANY,Company: 3x Heavy Armour Repulsortank
+TEXT_TOOLTIP_MANDALORIAN_HART_HEALTH,Health: 700 (Heavy Armour Medium Vehicle)
+TEXT_TOOLTIP_MARSTON,Marston was a Captain in the Stormtrooper garrison on Ryloth. When the Imperial Civil War broke out he took a group of stormtroopers and a Hutt they had captured off into the galaxy. Marston helped the Hutt, Calhoon, start up a syndicate which they named the Calhoon Syndicate, and based it out of the Corporate Sector. After a run-in with Viceprex Ilm Vaz-Weplinn, Calhoon and Marston fled to any warlord who would host them. 
+TEXT_TOOLTIP_MAX_REBO,Max Rebo was one of the only survivors of the explosion of Jabba's Sail Barge on Tatooine. Max is also one of the most famous musicians the galaxy has ever seen with every show selling out almost immediately. After losing most of his band on Tatooine, Rebo has been looking far and wide for new members to join his band all while taking work arranged for him by his new manager Eth Fin, an ex-criminal from Crimson Dawn. He will play anywhere as long as the pay is good and will always give his fair share to those who host him.
+TEXT_TOOLTIP_MINE_OPERATOR,+15% Income on Mining Worlds
+TEXT_TOOLTIP_MOLA,Mola the Hutt is a vengeful Hutt Warlord exiled from the Known Galaxy after discovering his own Clan had put a hit on him. Mola was one of the lead designers on the Bou'Halec Star Dreadnaught and his shipyards on Nal Hutta had provided most of the work for the Prototype. Once he had discovered the hit that was prepared for when the Capital Ship was complete, Mola stole the ship with his army of loyalists and slaves and fled from the known galaxy, taking refuge in Chiss space and starting anew on Pesfavri.
+TEXT_TOOLTIP_MOLARK,Molark served as Moff of Umbara from 6BBY to 4ABY. When Palpatine fell, Molark registered Umbara as a neutral planet and ruled with the assistance of his Governors. By 12ABY, he had been overthrown and the Governors ruled their own territories and Umbara was in a state of Civil War. Molark sided with Governor Ulria and accepted Supreme Leader Otiss' assistance in removing his enemies.
+TEXT_TOOLTIP_MONEYMAN,CT-777, also known as Moneyman, was a Galactic Marine that served under Bacara during the Clone Wars. Bacara noticed Moneyman always did more thinking than fighting, so would keep him in the backlines to assist the Jedi with tactics and battle planning. When Bacara set up the Caridan Authority he realised he needed someone to manage his funds, so he reached out to Moneyman and put him into his employ as Authority Bookkeeper.
+TEXT_TOOLTIP_MONRA,Monra Kix has been the personal bodyguard and enforcer of King Xelaq since the fall of the Shadow Collective. He has worked his way up from a small time criminal to Xelaq's second-in-command of the Syndicate and most trusted enforcer. He is loyal to the end.
+TEXT_TOOLTIP_MOORE,The newly crowned King of Mon Calamari after the death of King Lee-Char. Moore Fal-Char was more of an Imperial supporter compared to most other Mon Calamari and actively operated as an Imperial informant on many cases and was close friends with Grand Moff Tarkin. Using his finances and connections, Moore married into the Char family and then orchestrated the death of his wife, leading to him being named heir to the throne of Mon Calamari and all its wealth and glory. He was close with Count Jad and King Xelaq.
+TEXT_TOOLTIP_MUZU,CC-8585, Commander Muzu, was a clone commander stationed on Ryloth during the clone wars. He survived a number of battles before an injury sent him back to Kamino, where he then helped defend the cloning stations from the CIS invasion. Years later, Muzu was stationed on Hypori but defected when Moff Xoseph released the Tr3nch AI. Muzu would help Cogg for a while before also joining Bacara on Carida.
+TEXT_TOOLTIP_NEFK,A pyke soldier who was given to the Black Sun as part of a "personnel trade" to secure a peace deal between the two syndicates, Captain Nefk became a favourite of King Xelaq and was quickly given command of a small force. Nefk became fiercely loyal to Xelaq and would often be seen as one of the Black Sun's most loyal captains. Nefk would stand by Xelaq no matter what.
+TEXT_TOOLTIP_NICK_JONES,Captain Nick Jones was elected Governor of Abridon in 11ABY and won Abridon's independence from the Sovereign Order in 12ABY when Admiral ViRago returned from the core. Governor Jones served Abridon's people until his assassination in 19ABY Month 12 at the hands of an assassin loyal to Grand Admiral Bassim. Jones' death would prompt the people of Abridon to vote to join the New Republic, and Admiral ViRago was voted in as the new Governor, while also being employed by the New Republic as a military admiral in their Navy.
+TEXT_TOOLTIP_NUKEFIVE,N5-RE9 was a gorgeous droid who was passed around many different owners. Eventually it landed in the hands of Noo Vaas who signed it up for the AstroNuke program and N5-RE9 was loaded up with enough nuclear material to glass a planet and look good while doing it.
+TEXT_TOOLTIP_NUKEFOUR,A waiter on a luxury barge, N4-GR8 used to have a simple life on Muunilinst before being taken by Tr3nch and his forces and made into the AstroNuke he is today. Now, N4-GR8 is loaded with enough nuclear material to glass a planet and assassinate any high value target on the surface, all while saving the Armada millions of credits.
+TEXT_TOOLTIP_NUKEONE,A freshly built astromech unit filled to the brim with Kyber and explosives. N1-D5 was one of five AstroNukes built by Tr3nch and his CIS forces to be deployed to strike precision targets and cause maximum damage to the New Republic and Imperial Remnant without sacrificing the lives of his troops. N1-D5 is filled with enough explosive force to glass a planet. Perfect for high priority target, and high casualty, assassinations and terrorist attacks without the need to launch an invasion.
+TEXT_TOOLTIP_NUKETHREE,N3-Q9 was a psychopathic droid that lived in Jabba's Palace for a few years as a torture droid. Many say its a good thing this droid was stripped of all personality for this, but then they realise that now N3-Q9 is filled with enough material to glass a planet and are left to wonder, should they have just kept him as a torture droid?
+TEXT_TOOLTIP_NUKETWO,N2-R2 may not look like much but is a veteran of the Clone Wars and Galactic Civil War. He was captured by pirates after the Battle of Hoth and eventually was sold to Moff Xoseph. The astromech became a friend to Tr3nch, but soon found out how cold hearted the Admiral was when N2-R2 was drafted to the AstroNuke program, stripped of all insides until all that was left was basic motor functions, a brain, and the detonator. N2-R2 contains enough explosive material to glass a planet and kill billions of lives he originally fought to save.
+TEXT_TOOLTIP_OBLIVION,K'ton Darjz was taken, like most Jedi, at a very young age from his family to be trained. Darjz showed potential under Jedi Master Pong Krell, and eventually became a Jedi Knight and served in the Clone Wars. With his Master's betrayal and death on Umbara, K'ton was put under a strict watch and monitored. Darjz grew annoyed with the constant surveillance and killed the Jedi that was sent to watch him and fled into Separatist space to hideout. With the rise of Darth Narlia, K'ton was one of her potential apprentices and was named Darth Oblivion. In 12ABY, Oblivion would come to take command of the Nemesis Imperium, that would later form the basis for the Oblivion Empire that would span to his death in 35ABY.
+TEXT_TOOLTIP_OPEN_THE_ARK,Give Belloq the order to begin the Ritual to Open the Ark of Eden
+TEXT_TOOLTIP_ORDINII,General Or'dinii was the creator of the Oribevik. The Star Dreadnaught was heavily influenced by the Mandalorian Keldabe Battleship that made up the bulk of Joenmen's fleets but on a much larger scale. Or'dinii spent many years in exile on Yavin 4 working on the Oribevik until he was saved by Joenmen, who helped finish the Oribevik and in return, Or'dinii commanded the ship on many of Joenmen's crusades in the galaxy. As a warmonger, the crusades gave Or'dinii a purpose again, a purpose to show the galaxy the might of the Mand'alor.
+TEXT_TOOLTIP_ORDO,Kiz Ordo is a Mandalorian Admiral and Clan Ordo Leader under the command of Joenmen. He volunteered himself and his ship "Pioneer" to assist the exhibition for the Darksaber and was promoted from Captain to Admiral by Joenmen upon their return to Mandalore. 
+TEXT_TOOLTIP_ORIBEVIK,The Oribevik was designed and built by Joenmen loyalist Or'dinii on Yavin 4 to serve as almost an equal to Imperial SSDs. This Mandalorian Star Dreadnaught served Joenmen and his fleet well on a number of occasions. It is heavily armed, heavily defended, and ready to fight for Mandalore.
+TEXT_TOOLTIP_OSL_DS,A hidden asteroid based used by Joenmen to store the latest development in orbital defense, the OSL-DS. A stationary superlaser built for the sole purpose of planetary defense and fighting off invading forces, all within a medium sized and lightly armed asteroid. It requires a crew of only three organics to oversee a team of 3000 droids that keep the station running and fuelled.
+TEXT_TOOLTIP_OTISS,Vario Otiss was a secret clone of Palpatine that served as a "hired body double" during the Clone Wars, with his main purpose being Palpatine testing Project Necromancer. After Palpatine's duel with Mace Windu, an execution order was put on Vario as he could no longer serve his purpose as body double. Otiss fled to Bespin for years and eventually was kept under the protection of Lando Calrissian. He was forced to lay low when the Empire attacked but when they were gone and Palpatine was killed at Endor, Otiss saw this as his time. He revealed himself to a group of Imperial Warlords as the "true Palpatine" and that the one who died was just a clone.
+TEXT_TOOLTIP_OYL,Commander Oyl served in the Imperial Army as a tank commander in a number of operations to remove Separatist Remnants in the Outer Rim. Oyl is a distant relative of Count Jad, and so when Jad took over the Triarchy, Oyl was one of the first people Jad asked to help run his military. 
+TEXT_TOOLTIP_PARETTA,Dani Paretta served as Vice-Magistrate of the Corporate Alliance and was made Magistrate after the death of Passel Argente on Mustafar. Paretta did all he could to hold the Separatist Remnants together after the end of the Clone Wars but was forced to withdraw all Corporate Alliance resources by Senator Voe Atell. He went into hiding for years, hopping from planet to planet with what was left of the Corporate Alliance. Once Senator Voe Atell was rescued from prison, Dani Paretta joined again with the senator to reform the Corporate Alliance and serve the Confederate Armada.
+TEXT_TOOLTIP_PARETTA_SPECIAL,When in Orbit: allows construction of Corporate Alliance Artillery, Persuader Company
+TEXT_TOOLTIP_RADDOCK,Colonel Raddock is an ex-Storm Commando from the Imperial Storm Commandoes. He was seen highly as a well trained soldier and operative, completing every mission with ruthless efficiency. However, one day he was sent on his most dangerous job into Pyke territory to uncover the source of their illegal spice. During the mission Raddock discovered just how much more he could be earning if he joined up with the Pykes and very quickly defected and became a full time bounty hunter, working mostly for the Pyke Syndicate and the Hutt Cartel.
+TEXT_TOOLTIP_RANDOM_BOUNTY_HUNTER_DAVIK_TARR,- Davik Tarr (Infantry)
+TEXT_TOOLTIP_RANDOM_BOUNTY_HUNTER_ELLIE_PRIESTESS,- Ellie-Mae Theraxian (AT-TE)
+TEXT_TOOLTIP_RANDOM_BOUNTY_HUNTER_MAX_RADDOCK,- Max Raddock (Infantry)
+TEXT_TOOLTIP_RASPUTIN,Grand Moff Wilhuff Rasputin served as a Moff in the Core up until 3ABY, where he was promoted to Grand Moff a few months before The Battle of Endor. Rasputin purchased a Tagge Battlecruiser off of the House of Tagge to serve as his capital ship in honour of his promotion, and hosted The family of the Royal Core for a celebration. When Sate Pestage took over the Empire, the Grand Moff took the Royal Core and helped them escape the Empire, in return for Larrisa's hand in marriage.
+TEXT_TOOLTIP_RAZ,General Raz served as an Imperial Commando during the Mandalorian Civil War. Raz later joined Joenmen's exhibition for the Darksaber and served aboard the capital ship Kyr'amur for a short while before being granted his own ground force to command over and the rank of General of Joenmen's military.
+TEXT_TOOLTIP_RECRUIT_BRUZE,Hire Commander Bruze (Sovereign Stormtrooper) as a ground commander to assist in battles and train infantry units
+TEXT_TOOLTIP_RESPAWN_TR3NCH,The Unkillable Admiral: Respawns in a Bulwark-II if defeated
+TEXT_TOOLTIP_RESPAWN_TR3NCH2,The Unkillable Admiral 2: Respawns in a Munificent if defeated
+TEXT_TOOLTIP_ROTHAX,Staff Sergeant Rothax was a clone trooper serving in the Galactic Marines. He was last seen serving on Talus with a small blackmarket operation selling enhanced weapons to troopers and locals. Once Bacara made a return to run the Galactic Marines, Rothax joined his old commander and took command of the Victory-II Star Destroyer "Marine Escort".
+TEXT_TOOLTIP_ROTHAX_CARIDA,With Bacara taking command of Carida, Rothax was promoted to Vice Admiral and given command of the Secutor Star Destroyer "Pride of Carida" and made head of Bacara's Naval School and fleet. Rothax now teaches the new age of Imperial Navy Officers for High President Bacara and serves as his number 2 in all diplomatic decisions.
+TEXT_TOOLTIP_SCRAPS,A droid made of various scrapped parts of old battle droids, beskar, and whatever spare parts Joenmen had laying around. Scraps was built many years ago and over time has had upgrade after upgrade. Was part of the exhibition for the Darksaber.
+TEXT_TOOLTIP_SERAXIS,The Lord High Admiral served as an Admiral in the Imperial Navy operation in the Outer Rim territories. He was given the title of Warlord after becoming a feared rebel hunter. Days before Palpatine's death, Seraxis was sent to Yavin IV with his fleet. However, a trap awaited him and his ships were hacked and forced into an emergency hyperspace jump deep into the Unknown Regions. It took Seraxis a while to recover and rebuild his Executor, learning of Palpatine's death upon his return. He now vows to hunt down and kill every last rebel in the galaxy.
+TEXT_TOOLTIP_SHAY_SPECIAL,When in Orbit: allows construction of Recusant Light Destroyers, B2 Battle Droid Company
+TEXT_TOOLTIP_SHIV,Shiv Loraxxae is a loyal imperial captain from Chandrila. He served in the Republic navy during the Clone Wars, and even served as a spy for Mon Mothma in the early days of the Rebellion. However, when a Rebel assault on Scarif led to the death of Shiv's only son, he went to the ISB and gave them everything he had, including the location of five rebel bases across the Galaxy. Shiv was kept in an Imperial prison for 2 years for treason, but was pardoned when his intel checked out and thousands of rebels were killed or captured. 
+TEXT_TOOLTIP_SIEV_SONNG,Siev Sonng served as a Captain in the Separatist Navy for the majority of the Clone Wars. During an attack on Toydaria, Captain Sonng was captured by Jedi Master Kit Fisto and sent to a holding center. He was accidentally released a few weeks after the Republic fell and joined back up with the CIS forces. Sonng was promoted to Vice-Admiral by Chairman Vun Shay and served as Vice-Admiral in the Confederate Armada.
+TEXT_TOOLTIP_SLAYER,Slayer was a genetically enhanced Bio-Organic Weapon that Lord General Yex had purchased off of Umbrella Corporations to serve as Larissa's bodyguard when she was younger. Now that Larissa is older, Slayer serves as the families personal enforcer, assassin, bodyguard, butler, anything they need Slayer can do.
+TEXT_TOOLTIP_SOVEREIGN_STORMTROOPER,These elite shocktroopers of the Empire now serve under the Sovereign Order and see Vario Otiss as the true Emperor. The Sovereign Stormtroopers are made up of various Stormtrooper regiments loyal to Bassim, ViRago, Otiss and other remnants from across the galaxy. They are similarly equipped compared to average Stormtroopers and just as skilled with blasters and heavy weapons. The Sovereign Stormtroopers were all put through tough training and brainwashing to ensure full loyalty to Otiss and Bassim no matter what happened to the Order.
+TEXT_TOOLTIP_STAR_DESTROYER_THREE,The Imperial-III Star Destroyer, or ISD-III for short, was invented by Doctor Joenmen of Mandalore as a sub-branch of Project Stardust. After the successful test of the Death Star, Joenmen was granted the technology and resources to implement the axial superlaser onto a basic ISD-II model. The project was a success and the first ISD-III was born and named The Kyr'amur and later became Joenmen's flagship when he became Mand'alor. With the resources and technology once again at his disposal, Joenmen has dedicated his time to restarting Project Kyr'amur and produce ISD-IIIs on mass for his new Mandalorian Empire.
+TEXT_TOOLTIP_STOCK,General Stock was an Imperial General stationed on Coruscant when Isard took over. He was loyal to Sate Pestage, which led to his imprisonment. While en route to a prison facility their convoy was attacked and General Stock was rescued by Vario Otiss and his forces. Stock pledged his allegiance to the Supreme Leader, believing he was the true Emperor, and led Sovereign Forces in the ground assault on Coruscant.
+TEXT_TOOLTIP_SUHYLLE,King Moore Fal-Char's biggest support and advisor. Admiral Suhylle was put in charge of the Mon Calamari Royal Navy and given command of the MC90 "Royal Guard" as his flagship. He served as the head of the Navy for the entirety of Fal-Char's reign.
+TEXT_TOOLTIP_SUMMON_GYRO,Give Father Terminus, Priest Lazarus, and Priest Fortune the order to begin The Great Summoning. [ Requires 3 Cycles to prepare ]
+TEXT_TOOLTIP_SYD,A trandoshan Wookie hunter that served the Empire on Kashyyyk as a slaver. Syd was ruthless and hated wookies, but also hid his hatred for the Empire. He was approached by King Xelaq years ago with an offer to betray the Empire and steal a shuttle full of payroll and deliver it to the Black Sun for a large amount of pay. Syd did the job and gained a high bounty from the Empire, which eventually led to Syd becoming a private bounty hunter for the Black Sun on Mustafar.
+TEXT_TOOLTIP_TAMBOR_SPECIAL,When in Orbit: allows construction of AAT
+TEXT_TOOLTIP_TARR,Davik Tarr was a soldier in Saw Gerrera's Rebel movement based on Onderon. He was away on a mission with his team when he got news that Saw was killed on Jedha and immediately went rogue with the rest of his team. Their commander's rule was shortlived after Tarr challenged them to lead the group and very easily killed the man. Since taking control of the mercenary group he made some changes, starting with renaming the team "Gerrera's Devils". The group became mercs-for-hire, serving mostly under Imperial Warlords and criminal syndicates.
+TEXT_TOOLTIP_TECHT_FOX,Kallous Techt, one of the last Viceroys of the Trade Federation, maintains a fragment of the once-powerful corporation under Imperial rule. Retaining a single Lucrehulk-class carrier and a contingent of battle droids, Techt established himself on Chardaan, taking control of its shipyards after the fall of its governor. In 4 ABY, he was forced into an alliance with Lord High General Vixus Vulpe, choosing cooperation over destruction. As part of the Denon Hegemony, Techt now oversees economic operations and fleet production, ensuring the regime’s continued growth.
+TEXT_TOOLTIP_TECHT_SPECIAL,When in Orbit: allows construction of Lucrehulk Battlecruisers, B1 Battle Droid Platoons
+TEXT_TOOLTIP_THUNDER,Cassio Thunder was promoted to the head of the Imperial Occult Division following Palpatine's rise to power. Director Thunder was tasked with hunting down and finding Jedi, artefacts, ancient civilisations, ruins of old temples, and more. He was given a number of resources, including his own ISD-II, and plenty of funding to forward his research. In 2ABY, Thunder led an expedition into the Unknown Regions to search for ancient Rakatan remnants and eventually came across Rhand. Using Rhand as his base of operations, Thunder led multiple investigations in the Unknown Regions that eventually developed into the IOD becoming a Cult based out of Rhand and serving the will of Lord Gyro.
+TEXT_TOOLTIP_TIBANA_MINER,The old capital ship of Grand Admiral Bassim. The Tibana Miner was re-entered into the service of the Sovereign Order under the command of an unknown commander after Bassim upgraded his command to the newly built Devastator-Class Battleship. 
+TEXT_TOOLTIP_TIBANA_MINER_ENLIST,Give command of the ISD-II "Tibana Miner" to a commander and re-enter the ship into service under the Sovereign Order [ Grants ISD-II "Tibana Miner" minor hero ]
+TEXT_TOOLTIP_TR3NCH,Admiral Trench fell at the hands of Jedi Knight Anakin Skywalker just weeks before the end of the Clone Wars, or so the Galaxy thought. Operation: Tr3nch was put into place by Count Dooku almost immediately after word of the Admiral's death reached him and Trench's brain was extracted and cloned. It was then fed into a Supercomputer and became the fearsome Tr3nch AI. After the fall of the CIS, Tr3nch was shut down by Palpatine but was revived in 6ABY by Moff Xoseph on Hypori. After reactivation, Tr3nch went on to become a constant threat to the galaxy, serving the Hypori Confederacy, as a mercenary, and then as Supreme Admiral of the Tr3nch Armada before his final shutdown in 15ABY.
+TEXT_TOOLTIP_ULRIC_GRANT,Admiral Ulric Grant served in the Imperial Navy under a number of different imperials. After the death of Palpatine, Grant went into temporary retirement on Serenno for a few years, enjoying not having to fight constant wars. When Jad took over the Triarchy with his coup, Grant was one of the few imperials Jad called upon to join him, and eventually decided to stay with the Triarchy after the return of King Moore.
+TEXT_TOOLTIP_VAAS,Noo Vaas took over command of the Techno Union after the death of Wat Tambor. He immediately surrendered to the Empire and was semi-exiled to Hypori where he was forced to create various weapons for the Empire. After the death of Palpatine, Noo Vaas assisted Moff Xoseph in reactivating the Tr3nch AI, but later fled to roam the galaxy for a few years. He returned to Hypori after Tr3nch had sent an extraction team to rescue Vaas from a New Republic prison. Vaas would later become one of the largest investors in the Tr3nch Armada.
+TEXT_TOOLTIP_VALIANT,Admiral Rex Valiant is a Republic Navy Veteran who served in the Clone Wars, serving in battles such as The Battle of Ryloth, The Battle of Kamino and The Battle of Coruscant. After the formation of the Empire, Valiant was employed by Loronar Corporations to lead their private fleet. Valiant was eventually given command of the first Torpedo Sphere "Loronar Special" and continued to serve with Loronar after the death of Palpatine.
+TEXT_TOOLTIP_VAXIOUS,Vaxious was an enforcer for the Hutt Cartels before becoming a spy and joining the Black Sun. When he was compromised, Vaxious had to be extracted by Syd and eventually went underground for a while before resurfacing as one of Xelaq's main enforcers and commanding "Sun Veil" as part of the Black Sun's criminal fleet.
+TEXT_TOOLTIP_VICTORY3,The Victory-III Star Destroyer was created by Joenmen to serve as an escort for Mandalorian Capital ships, but also as a trap unit. The Victory-III was fitted with a weaker version of the ISD-III Superlaser and was designed more for hit and run raids on large hostile fleets, rather than direct invasions and attacks. Even though one was ever made by Joenmen before he scrapped the idea, the experimental Victory-III was still put to use by the clone Jo-3n, who proceeded to make two more based off of the prototype.
+TEXT_TOOLTIP_VIRAGO,ViRago was an Admiral stationed on his homeworld of Abridon in 3ABY. He was forced to retreat after Rebel forces quickly hit the planet days before the Battle of Endor. During the Battle of Endor, ViRago headed a counter-attack on Abridon and successfully reclaimed the planet. When Supreme Leader Otiss and Grand Admiral Bassim set up on Bespin, ViRago offered his support and allowed the Sovereign Order to use Abridon as a base of operations. In 12ABY, the Admiral retires to Abridon to lead the planets personal defense fleet, eventually joining the New Republic in 20ABY.
+TEXT_TOOLTIP_VIRLO,Master Scientist Virlo Madone, cousin of Separatist Scientist Doctor Nuvo Vindi, served the Empire in secret for years on Kamino. Doctor Madone was called to Byss in 4ABY with the death of Palpatine, but while en route was intercepted and captured by pirates. He was later saved by Commander Le Blanke and Captain Loraxxae and joined them before also joining up with the Sovereign Order as Supreme Leader Otiss' Special Weapons lead.
+TEXT_TOOLTIP_VSDIII_WEAP1,1x Axial Superlaser: 1 / 60.0s / 40.0km
+TEXT_TOOLTIP_VULPE,Vixus Vulpe rose from Moff of Denon to Grand Moff after uncovering and suppressing a conspiracy to assassinate Darth Vader, personally executing the traitorous officials involved. Rewarded by Emperor Palpatine for his loyalty, Vulpe was granted control over the sector, where he established a reputation for efficiency and calculated governance. Following the Emperor’s death, Vulpe abandoned any pretense of loyalty to the collapsing Empire, securing Denon and Chardaan as the foundation of his own regime. Styling himself as Lord High General of the Denon Hegemony, Vulpe now pursues a doctrine of economic strength and controlled expansion, building wealth and military power in preparation for the conflicts yet to come.
+TEXT_TOOLTIP_VUN_SHAY,Chairman Vun Shay was one of the 5 Chairmen to run the Commerce Guild after the collapse of the CIS. Shay would suffer a great betrayal, as his brother would kill one of the other Chairmen that led to 3 of them withdrawing and stealing millions of credits. This left Shay alone to run a crumbling Guild and eventually led to his arrest. Upon his release in 4ABY, Shay hired the bounty hunter Davik Tarr to kill his brother and then took over the newly reformed Commerce Guild. He secretly supported Tr3nch's rise from 9ABY to 11ABY and officially joined the Confederate Armada in 12ABY.
+TEXT_TOOLTIP_WARMANDO,Soldier-0047 aka "The War Mando" is a biologically engineered weapon of war designed by Joenmen's Scientists. He is bigger, stronger, and faster than most Mandalorian warriors. In many social settings, Soldier-0047 acts as Joenmen's personal bodyguard, but in the Crusades Soldier-0047 served on the frontlines wherever he was needed. An entire battalion of Super Soldiers was ordered to be made following the same pattern of Soldier-0047 to serve as the new "Crusaders of Mandalore".
+TEXT_TOOLTIP_WARMANDO_HEALTH,Health: 750 (Hero)
+TEXT_TOOLTIP_WESKER,Albert Wesker is a mysterious man with many saying he is a veteran of the Clone Wars. Wesker took control of Umbrella Corporations after the mysterious death of the previous owner and moved the company to focus on researching bio-weapons and experimenting on force users. This gave him favour in the Empire, and he received a steady flow of Jedi captured by the Empire for him to experiment on. After years of research Wesker was able to give himself force powers, but when the Emperor fell he aligned himself with any warlord that would fund his research.
+TEXT_TOOLTIP_WESKER_HEALTH,Health: 750 [10%/5s] (Super Soldier)
+TEXT_TOOLTIP_WESKER_MOVE,Speed: 5.0
+TEXT_TOOLTIP_WESKER_OUROBOROS,Now Ouroboros is complete, Wesker has reached his true form. He is faster than an enhanced fighter, stronger than a zillo beast, and always the smartest in the room. Wesker's only goal now? Spread Ouroboros across the Galaxy and create an army of super soldiers that will rival any army that stands against him.
+TEXT_TOOLTIP_WESKER_SPECIAL,When in orbit: unlocks Project Ouroboros research 
+TEXT_TOOLTIP_WESKER_WEAP1,1x Lightsaber: 1 / 0.2s / 1m
+TEXT_TOOLTIP_XELAQ,King of the Black Sun Cartel and elected King of Mustafar. Xelaq was exiled from his home after an Imperial Warlord set up shop and brought the New Republic knocking on his door. He called on an old friend, Moore Fal-Char, for refuge. Moore agreed to host Xelaq on the condition that Xelaq helped Moore with his plans to conquer the galaxy and remove the tyranny of the Empire.
+TEXT_TOOLTIP_XOSEPH,Xoseph was the Moff that was tasked by Palpatine to shut down the Tr3nch AI at the end of the Clone Wars. Xoseph was then granted control of Hypori and its factories, alongside the top secret mission to guard the Tr3nch AI and prevent its revival. After Palpatine met his fate at Endor, Moff Xoseph decided to make his claim to the throne, reviving the one thing he was ordered to keep dead. Reactivating the Tr3nch AI would prove to be a mistake, as Tr3nch would kill Xoseph in 6ABY and take control of all of Xoseph's assets.
+TEXT_TOOLTIP_YEX,Lord General Yex of the Royal Core served the Imperial Army for many years, even serving as a Republic commander in a number of battles during the Clone Wars. The Lord General was well known in the Imperial Courts and Councils, and was a target in Emperor Pestage's purges. Yex gave his only daughter to his friend Grand Moff Rasputin to marry in return for safe passage off of Coruscant, caring only for his family. Yex would later regret his decision and in 19ABY would commit suicide after seeing how his decisions had torn his family apart and how alone it had left him.
+TEXT_TOOLTIP_ZOE,Grand Director Zoe Raddock was a high performing ISB Officer with multiple higher-ups seeing a lot of potential in her. However, her reputation was tainted after her brother Max defected from the Empire and became a bounty hunter, which caused her to lose out on a number of promotions. The death of the Emperor saw her comeback, as she had spent a few years gathering allies and resources. She broke away from the Empire and started her own secret service group for hire, The Directorate.
+TEXT_UNIT_A9_LAZARUS,A9 Floating Fortress, Lazarus II
+TEXT_UNIT_A9_NEFK,A9 Floating Fortess, Xelaq's Will
+TEXT_UNIT_BASSIM_UPGRADE,Upgrade Grand Admiral Bassim to The Devastator
+TEXT_UNIT_BESKAR_AT_AT_WALKER,Beskar Plated AT-AT Walker
+TEXT_UNIT_BESKAR_GALLEON,Beskar Plated Galleon
+TEXT_UNIT_BESKAR_NEBULON_FRIGATE,Beskar Plated Nebulon-B Frigate
+TEXT_UNIT_BESKAR_QUASAR,Beskar Plated Quasar
+TEXT_UNIT_CRIMSON_II,Crimson Victory-III Star Destroyer
+TEXT_UNIT_DEVASTATOR_BATTLESHIP,Devastator-Class Battleship
+TEXT_UNIT_ED3Q7,Persuader Enforcer Droid
+TEXT_UNIT_GAZ_TAMBOR,Corporate Alliance Artillery
+TEXT_UNIT_GHOST,4x Canderous Assault Tank
+TEXT_UNIT_HA_AAT,Heavy Armour AAT
+TEXT_UNIT_HA_AAT_COMPANY,Heavy Armour AAT Company
+TEXT_UNIT_JOENMEN_MANDALORIAN_SOLDIER_PLATOON,Loyal Joenmen Mandalorian Soldiers
+TEXT_UNIT_JOENMEN_MANDALORIAN_SOLDIER_SQUAD,Loyal Joenmen Mandalorian Soldiers
+TEXT_UNIT_JUGGERNAUT_FATHER,A6 Juggernaut, House of Gyro
+TEXT_UNIT_LOXAF,Beskar AT-AT Walker, Titan of Mandalore
+TEXT_UNIT_MANDALORIAN_AT_AT_WALKER,Mandalorian AT-AT Walker
+TEXT_UNIT_MANDALORIAN_HART,Heavy Armour Repulsortank
+TEXT_UNIT_MANDALORIAN_HART_COMPANY,Heavy Armour Repulsortank Company
+TEXT_UNIT_NEMESIS,Sorannan Star Destroyer, Nemesis
+TEXT_UNIT_OPEN_THE_ARK,Open the Ark of Eden
+TEXT_UNIT_ORIBEVIK,Oribevik Star Dreadnaught
+TEXT_UNIT_PRIESTESS,AT-TE Walker, Priestess
+TEXT_UNIT_RECRUIT_BRUZE,Recruit Bruze
+TEXT_UNIT_SOVEREIGN_STORMTROOPER_PLATOON,Sovereign Stormtrooper Platoon
+TEXT_UNIT_STAR_DESTROYER_THREE,Imperial-III Star Destroyer
+TEXT_UNIT_SUMMON_GYRO,The Great Summoning
+TEXT_UNIT_TIBANA_MINER,Re-enter the Tibana Miner into service
+TEXT_UNIT_VICTORY_DESTROYER_MK3,Experimental Victory-III Star Destroyer
+TEXT_WARLORD_RETURN_BASSIM,Bassim: That was unpleasant. The loss of The Devastator is a minor setback but we will recover. Operations will continue as planned commander. [ Bassim has returned in command of the ISD-I "Independence" ]
+TEXT_WARLORD_RETURN_JADE,Darth Oblivion: Darth Order was a reckless fool and got themself killed. While we will mourn their loss, I will begin training my new find. Commander, meet Darth Jade, my new apprentice. [ Darth Jade (Sith Apprentice) has replaced Darth Order following their death ]
+TEXT_WARLORD_RETURN_JOENMEN,Joennmen: The Galaxy thinks I can be killed and forgotten that easily? All hands, prepare for Operation Rebirth.
+TEXT_WARLORD_RETURN_LAZARUS,Father Terminus: Our faithful friend Lazarus has survived his recent encounter at the cost of the Lazarus Pit. Our force may be weakened, but our friend lives on. [ Lazarus has returned in command of the A9 Floating Fortress "Lazarus II" ]
+TEXT_WARLORD_RETURN_ORDER,Darth Oblivion: It is a shame that Lord Ravager has fallen, but give me time and Darth Order will become a much more worthy apprentice that could rival Lord Vader himself. [ Darth Order (ISD-II) has replaced Darth Ravager following his death ]
+TEXT_WARLORD_RETURN_TR3NCH,Tr3nch: You think you have won... chchchch... this is only a minor setback. [ Tr3nch has returned in command of the Bulwark-II Battlecruiser Immortus ]
+TEXT_WARLORD_RETURN_TR3NCH2,Tr3nch: I am getting tired of your interfering... chchchch... I will crush you like the pest you are. [ Tr3nch has returned in command of the Munificent frigate Brilliance ]
